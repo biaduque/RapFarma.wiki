@@ -1,3 +1,3 @@
-_**Tema 1.**_
-# Proposta: aplicativo de compra de remédios focado ao público idoso (visando acessibilidade, filtragem de preços e ambiente interativo para o usuário), onde o usuário pode comparar preços, realizar compras e receber via delivery em sua casa o pedido. 
+# _**Tema 1.**_
+##  Proposta: aplicativo de compra de remédios focado ao público idoso (visando acessibilidade, filtragem de preços e ambiente interativo para o usuário), onde o usuário pode comparar preços, realizar compras e receber via delivery em sua casa o pedido. 
 As farmácias se cadastram no aplicativo e disponibilizam seu catálogo e cupons de desconto para que os usuários possam realizar a compra (similar ao aplicativo iFood).
