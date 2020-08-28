@@ -8,6 +8,7 @@ _**Beatriz Duque Estrada Teixeira da Silva**_
 * competências:conhecimento avançado no Pacote Office, desing gráfico e conhecimento intermediário em 
 * desenvolvimento e programação.
 
+
 _**João Pedro Leite Belforti **_
 * email: joaopedro.1511@gmail.com
 * Formação Acadêmica:
