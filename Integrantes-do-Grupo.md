@@ -4,8 +4,6 @@
 * línguas: Espanhol fluente e inglês básico
 * competências:conhecimento avançado no Pacote Office, desing gráfico e conhecimento intermediário em 
 * desenvolvimento e programação.
-
-
 ###João Pedro Leite Belforti
 * email: joaopedro.1511@gmail.com
 * Formação Acadêmica: ensino médio integrado ao técnico Sistemas da Informação - ITB 2016 (não concluido)/ensino médio básico- Colégio Nossa Senhora da Misericórdia 2017-2019/ ciência da computação UNIVERSISDADE Presbiteriana Mackenzie 2019-2022 (cursando)
