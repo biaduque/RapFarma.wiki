@@ -1,6 +1,6 @@
 # _**Tema 1.**_
-_ Proposta: aplicativo de compra de remédios focado ao público idoso (visando acessibilidade, filtragem de preços e ambiente interativo para o usuário), onde o usuário pode comparar preços, realizar compras e receber via delivery em sua casa o pedido.
-As farmácias se cadastram no aplicativo e disponibilizam seu catálogo e cupons de desconto para que os usuários possam realizar a compra (similar ao aplicativo iFood)._
+_Proposta: aplicativo de compra de remédios focado ao público idoso (visando acessibilidade, filtragem de preços e ambiente interativo para o usuário), onde o usuário pode comparar preços, realizar compras e receber via delivery em sua casa o pedido._
+_As farmácias se cadastram no aplicativo e disponibilizam seu catálogo e cupons de desconto para que os usuários possam realizar a compra (similar ao aplicativo iFood)._
 * Diferencial: Aplicativo acessível e de fácil acesso para usuários, principalmente idosos, com o intuito de oferecer a melhor compra e pronta entegra para os usuários.
 * Problemática: muitas fármácias de bairro monopolizam preços já que os clientes não fazem pesquisas antes de realizar as compras, e assim, acabam optando por compras mais caras pela farmácia do bairro ser mais acessível.
 
