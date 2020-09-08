@@ -1,6 +1,7 @@
 # Diagrama de casos de Uso
 
-![Diagrama de casos de uso](https://flic.kr/p/2jEJ4JA)
+
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50321348482/in/dateposted-public/" title="Diagrama de casos de Uso"><img src="https://live.staticflickr.com/65535/50321348482_50d30c6c28_z.jpg" width="640" height="495" alt="Diagrama de casos de Uso"></a>
 
 O PDF com a descrição do diagrama de uso se encontra no repositório desta wiki. 
 
@@ -18,5 +19,4 @@ O PDF com a descrição do diagrama de uso se encontra no repositório desta wik
 *  Usuário - se cadastra no aplicativo para que seja possível realizar o pedido dos produtos. - realiza o pagamento de acordo com a forma desejada.
 
 4) Identifique as informações de entrada e saída de cada atividade de negócio
-
-![tabela de ações](https://flic.kr/p/2jEHfbt)
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50321188511/in/dateposted-public/" title="tabelas"><img src="https://live.staticflickr.com/65535/50321188511_a9556de3f3_z.jpg" width="495" height="637" alt="tabelas"></a>
