@@ -1,6 +1,6 @@
 # Diagrama de casos de Uso
 
-![](https://flic.kr/p/2jEJ4JA)
+![Diagrama de casos de uso](https://flic.kr/p/2jEJ4JA)
 
 O PDF com a descrição do diagrama de uso se encontra no repositório desta wiki. 
 
