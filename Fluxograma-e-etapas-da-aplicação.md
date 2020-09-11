@@ -3,7 +3,7 @@ Feito por: Beatriz Duque, João Pedro, Daniel Faia
 
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50330128346/in/dateposted-public/" title="_Fluxograma RapFarma"><img src="https://live.staticflickr.com/65535/50330128346_7b9a078a7f_z.jpg" width="640" height="495" alt="_Fluxograma RapFarma">
 
-O PDF com a descrição do diagrama de uso se encontra no repositório desta wiki. 
+O PDF com a descrição do do fluxograma se encontra no repositório desta wiki. 
 
 1) Analise o cenário de negócio do tema de projeto escolhido pelo seu grupo. O cenário de negócio da RapFarma engloba usuários de todas as faixas etárias, mas com prioridade ao público idoso devido às preocupações com acessibilidade, principalmente em tempos de pandemia.
 * 
