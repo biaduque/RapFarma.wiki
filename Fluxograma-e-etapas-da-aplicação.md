@@ -1,5 +1,5 @@
 # Diagrama de casos de Uso
-
+Feito por: Beatriz Duque, João Pedro, Daniel Faia
 
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50330239057/in/dateposted-public/" title="_Fluxograma"><img src="https://live.staticflickr.com/65535/50330239057_4a9cb2e717_z.jpg" width="640" height="495" alt="_Fluxograma">
 
