@@ -1,7 +1,7 @@
 # Diagrama de casos de Uso
 
 
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50321348482/in/dateposted-public/" title="Diagrama de casos de Uso"><img src="https://live.staticflickr.com/65535/50321348482_50d30c6c28_z.jpg" width="640" height="495" alt="Diagrama de casos de Uso"></a>
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50329288433/in/dateposted-public/" title="casos de uso"><img src="https://live.staticflickr.com/65535/50329288433_5dc971ed48_z.jpg" width="640" height="495" alt="casos de uso">
 
 O PDF com a descrição do diagrama de uso se encontra no repositório desta wiki. 
 
