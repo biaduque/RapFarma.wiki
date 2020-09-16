@@ -19,3 +19,7 @@ grupo: Beatriz Duque, João Pedro, Daniel Faia
 * Cliente - faz o pedido e realiza o pagamento 
 * Entregador – recolhe o pedido da farmácia e leva até o cliente 
 * Farmácia- disponibiliza o pedido do comprador ao entregador para ser entregue. 
+
+## DICIONÁRIO DE DADOS
+
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50349687591/in/dateposted-public/" title="Dicionário de dados"><img src="https://live.staticflickr.com/65535/50349687591_e71007221a_w.jpg" width="400" height="298" alt="Dicionário de dados"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
