@@ -2,8 +2,8 @@
 
 grupo: Beatriz Duque, João Pedro, Daniel Faia
 
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50330155826/in/dateposted-public/" title="casos de uso"><img src="https://live.staticflickr.com/65535/50330155826_560aa34849_z.jpg" width="640" height="495" alt="casos de uso">
-
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50330155826/in/dateposted-public/" title="casos de uso"><img src="https://live.staticflickr.com/65535/50330155826_226d5a51c0_z.jpg" width="640" height="495" alt="casos de uso"></a>
+***
 
 **CENÁRIO DE NEGÓCIO PROPOSTO**
 * Cenário envolvendo o usuário do aplicativo, entregadores e farmácias que disponibilizarão produtos para o delivery. 
@@ -26,6 +26,3 @@ grupo: Beatriz Duque, João Pedro, Daniel Faia
 <div class="parent">
     <a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50349687591/in/dateposted-public/" title="Dicionário de dados"><img src="https://live.staticflickr.com/65535/50349687591_e71007221a_w.jpg" width="400" height="298" alt="Dicionário de dados"</a>
 </div>
-`` .parent {
-    text-align: center;
-}
