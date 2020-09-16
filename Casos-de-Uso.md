@@ -21,6 +21,11 @@ grupo: Beatriz Duque, João Pedro, Daniel Faia
 * Farmácia- disponibiliza o pedido do comprador ao entregador para ser entregue. 
 
 ## DICIONÁRIO DE DADOS
-<center>
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50349687591/in/dateposted-public/" title="Dicionário de dados"><img src="https://live.staticflickr.com/65535/50349687591_e71007221a_w.jpg" width="400" height="298" alt="Dicionário de dados"</a>
-</center>
+
+
+ .parent {
+    text-align: center;
+}
+<div class="parent">
+    <a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50349687591/in/dateposted-public/" title="Dicionário de dados"><img src="https://live.staticflickr.com/65535/50349687591_e71007221a_w.jpg" width="400" height="298" alt="Dicionário de dados"</a>
+</div>
