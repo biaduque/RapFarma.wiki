@@ -2,7 +2,7 @@
 
 grupo: Beatriz Duque, João Pedro, Daniel Faia
 
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50330155826/in/dateposted-public/" title="casos de uso"><img src="https://live.staticflickr.com/65535/50330155826_226d5a51c0_z.jpg" width="640" height="495" alt="casos de uso"></a>
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/with/50330155826/" title="casos de uso"><img src="https://live.staticflickr.com/65535/50330155826_87f7bd3d44_b.jpg" width="1024" height="791" alt="casos de uso"></a>
 ***
 
 **CENÁRIO DE NEGÓCIO PROPOSTO**
