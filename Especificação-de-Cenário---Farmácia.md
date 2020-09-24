@@ -30,7 +30,8 @@ Caso de Uso EFETUAR COMPRA/REALIZAR PEDIDO
 
 </br>
 
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Farm%C3%A1cia/especifica%C3%A7%C3%A3o%20caso%20de%20uso%20-%20farmacia.png )
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50380498732/in/dateposted-public/" title="especificação caso de uso - farmacia"><img src="https://live.staticflickr.com/65535/50380498732_12073eb85c_z.jpg" width="640" height="194" alt="especificação caso de uso - farmacia"></a>
+
 ***
 
 <br> 
@@ -39,7 +40,7 @@ Caso de Uso EFETUAR COMPRA/REALIZAR PEDIDO
 
 </br>
 
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50380319361/in/dateposted-public/" title="fluxo principal"><img src="https://live.staticflickr.com/65535/50380319361_9ebe5825bf_m.jpg" width="211" height="240" alt="fluxo principal"></a>
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50380319361/in/dateposted-public/" title="fluxo principal"><img src="https://live.staticflickr.com/65535/50380319361_9ebe5825bf_z.jpg" width="563" height="640" alt="fluxo principal"></a>
 
 ***
 
@@ -49,4 +50,4 @@ Caso de Uso EFETUAR COMPRA/REALIZAR PEDIDO
 
 </br>
 
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50380319391/in/dateposted-public/" title="fluxo alternativo"><img src="https://live.staticflickr.com/65535/50380319391_63c34de889_m.jpg" width="240" height="77" alt="fluxo alternativo"></a>
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50380319391/in/dateposted-public/" title="fluxo alternativo"><img src="https://live.staticflickr.com/65535/50380319391_63c34de889_z.jpg" width="640" height="205" alt="fluxo alternativo"></a>
