@@ -23,8 +23,30 @@ Diagrama de Casos de Uso
 Caso de Uso EFETUAR COMPRA/REALIZAR PEDIDO
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50380177556/in/dateposted-public/" title="Casos de uso Isolados - Farmácia"><img src="https://live.staticflickr.com/65535/50380177556_91d09e2920_c.jpg" width="800" height="511" alt="Casos de uso Isolados - Farmácia"></a>
 ***
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Farm%C3%A1cia/especifica%C3%A7%C3%A3o%20caso%20de%20uso%20-%20farmacia.png)
+
+<br> 
+
+## Especificação do cenário de Uso- Farmácia
+
+</br>
+
+![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Farm%C3%A1cia/especifica%C3%A7%C3%A3o%20caso%20de%20uso%20-%20farmacia.png )
 ***
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Farm%C3%A1cia/fluxo%20principal.png)
+
+<br> 
+
+## Fluxo Principal
+
+</br>
+
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50380319361/in/dateposted-public/" title="fluxo principal"><img src="https://live.staticflickr.com/65535/50380319361_9ebe5825bf_m.jpg" width="211" height="240" alt="fluxo principal"></a>
+
 ***
-![](https://github.com/biaduque/RapFarma/blob/master/Farm%C3%A1cia/fluxo%20alternativo.png)
+
+<br> 
+
+## Fluxo Alternativo
+
+</br>
+
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50380319391/in/dateposted-public/" title="fluxo alternativo"><img src="https://live.staticflickr.com/65535/50380319391_63c34de889_m.jpg" width="240" height="77" alt="fluxo alternativo"></a>
