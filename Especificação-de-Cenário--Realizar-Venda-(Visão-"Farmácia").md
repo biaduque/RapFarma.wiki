@@ -26,7 +26,7 @@ Caso de Uso REALIZAR VENDA/SEPARAR PEDIDO
 
 <br> 
 
-## Especificação do cenário de Uso- Farmácia
+## Especificação do cenário de Uso- Visão -> Farmácia
 
 </br>
 
