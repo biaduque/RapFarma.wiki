@@ -2,7 +2,11 @@
 
 grupo: Beatriz Duque, João Pedro, Daniel Faia
 
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50330155826/in/dateposted-public/" title="casos de uso"><img src="https://live.staticflickr.com/65535/50330155826_cc225c6781_b.jpg" width="1024" height="791" alt="casos de uso"></a>
+<br>
+
+![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Casos%20de%20uso%20-%20realizando%20um%20pedido%20na%20rapFarma.png)
+
+</br>
 ***
 
 **CENÁRIO DE NEGÓCIO PROPOSTO**
