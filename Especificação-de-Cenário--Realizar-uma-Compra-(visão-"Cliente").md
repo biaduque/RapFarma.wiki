@@ -22,6 +22,10 @@ Diagrama de Casos de Uso
 Caso de Uso EFETUAR COMPRA/REALIZAR PEDIDO
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50380358052/in/dateposted-public/" title="Casos de uso Isolados - Usuário"><img src="https://live.staticflickr.com/65535/50380358052_cf6b3b707a_c.jpg" width="800" height="511" alt="Casos de uso Isolados - Usuário"></a>
 
+*
+## Especificação ator Cliente - Interação com o sistema
+![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Especifica%C3%A7%C3%A3o-%20cliente.png)
+*
 
 ***
 ## Identificador RF001
