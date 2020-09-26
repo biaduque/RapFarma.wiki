@@ -22,7 +22,10 @@ Diagrama de Casos de Uso
 Caso de Uso EFETUAR COMPRA/REALIZAR PEDIDO
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50380358052/in/dateposted-public/" title="Casos de uso Isolados - Usuário"><img src="https://live.staticflickr.com/65535/50380358052_cf6b3b707a_c.jpg" width="800" height="511" alt="Casos de uso Isolados - Usuário"></a>
 
+
 ***
+## Identificador RF001
+
 ![](https://raw.githubusercontent.com/biaduque/RapFarma/master/cliente/caso%20cliente.png)
 ***
 ![](https://raw.githubusercontent.com/biaduque/RapFarma/master/cliente/fluxo%20principal.png)
