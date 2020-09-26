@@ -27,7 +27,7 @@ Caso de Uso REALIZAR VENDA/SEPARAR PEDIDO
 <br> 
 
 ## Especificação do cenário de Uso- Visão -> Farmácia
-## Identificador RP002
+## Identificador RF002
 
 </br>
 
