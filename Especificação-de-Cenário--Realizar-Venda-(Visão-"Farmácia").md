@@ -13,6 +13,8 @@ Especificação do cenário realizar venda envolvendo os três atores: Farmácia
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50380358022/in/dateposted-public/" title="Especificação do cenário"><img src="https://live.staticflickr.com/65535/50380358022_d392b2676a_b.jpg" width="1024" height="668" alt="Especificação do cenário">
 
 ***
+![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Especifica%C3%A7%C3%A3o-%20farmacia.png)
+***
 Regras de Negócio – Casos de Uso 
 
 ***
