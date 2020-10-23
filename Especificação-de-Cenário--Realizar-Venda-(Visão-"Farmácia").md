@@ -44,8 +44,7 @@ Caso de Uso REALIZAR VENDA/SEPARAR PEDIDO
 
 </br>
 
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50380319361/in/dateposted-public/" title="fluxo principal"><img src="https://live.staticflickr.com/65535/50380319361_9ebe5825bf_z.jpg" width="563" height="640" alt="fluxo principal"></a>
-
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50380319361/in/dateposted-public/" title="fluxo principal"><img src="https://live.staticflickr.com/65535/50380319361_11cb7a7f9f_z.jpg" width="563" height="640" alt="fluxo principal"></a>
 ***
 
 <br> 
