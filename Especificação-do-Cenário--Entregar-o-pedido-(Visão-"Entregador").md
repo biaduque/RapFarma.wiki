@@ -28,7 +28,7 @@ Caso de Uso EFETUAR COLETAR PEDIDO/ENTREGAR
 ## Especificação do cenário de Uso- Visão -> Entregador
 ## Identificador RF003
 ***
-| Classe | Descrição |
+| Nome| Coletar pedido|
 |--------|-----------|
 |Cliente|Classe Cliente que engloba os atributos de cada cliente, bem como os pedidos que pode realizar|
 |pedido|envolve os produtos selecionados e o cliente que fez o pedido|
