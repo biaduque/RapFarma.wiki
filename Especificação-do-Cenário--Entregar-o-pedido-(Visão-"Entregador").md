@@ -18,7 +18,14 @@ Especificação do cenário realizar venda envolvendo os três atores: Farmácia
 Regras de Negócio – Casos de Uso 
 
 ***
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/regras%20de%20negocio.png)
+|Número|Regra de negócio|
+|--------|-----------|
+|RN1|Os logins só serão aceitos após a validação do CNPJ da farmácia|
+|RN2|Os logins de usuário cliente só serão aceitos após validação e cadastro do CPF|
+|RN3|Os logins de entregadores só serão aceitos após a validação de seu CPF e cadastro como entregador|
+|RN4|As farmácias devem concordar com os impostos e taxas do aplicativo, cadastrando sua carteira virtual no mesmo.|
+|RN5|Os usuários clientes efetuam o pagamento diretamente ao aplicativo e este encaminha o pagamento|
+|RN6|Os entregadores recebem o valor da corrida diretamente da farmácia|
 ***
 
 Diagrama de Casos de Uso 
