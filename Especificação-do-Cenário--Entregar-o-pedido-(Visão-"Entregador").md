@@ -39,6 +39,15 @@ Caso de Uso EFETUAR COLETAR PEDIDO/ENTREGAR
 |Pontos de inclusão|Pontos de Inclusão	Verificar solicitações de pedidos.|
 |Pontos de extensão|Pontos de Extensão	Receber pela entrega.|
 ***
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/entregador/fluxos%20principais.png)
+|Ações do ator| Ações do sistema|
+|--------|-----------|
+|1. Ator realiza o cadastro no aplicativo como entregador|2. Sistema registra o cadastro no banco de dados|
+|3. Ator realiza o login no aplicativo com e-mail e senha|4. Sistema busca pelo login realizado
+5. Ator é informado que há pedidos em farmácias próximas a ele para serem entregues
+6. Sistema mostra quais pedidos estão disponíveis para serem retirados.|
+|7. Ator seleciona Farmácia onde retirará os produtos|8. Sistema informa a qual farmácia se dirigir.|
+|Regras de negócio|RN3, RN6.|
+|9. Ator retira o pedido na farmácia.|10. Sistema informa ao cliente que o pedido está a caminho.|
+|11. Ator atualiza o estado da entrega|12. Sistema declara pedido como finalizado e paga o entregador.|
 ***
 ![](https://raw.githubusercontent.com/biaduque/RapFarma/master/entregador/fluxo%20secundario.png)
