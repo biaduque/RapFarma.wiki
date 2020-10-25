@@ -28,7 +28,15 @@ Caso de Uso EFETUAR COLETAR PEDIDO/ENTREGAR
 ## Especificação do cenário de Uso- Visão -> Entregador
 ## Identificador RF003
 ***
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/entregador/caso%20entregador.png)
+| Classe | Descrição |
+|--------|-----------|
+|Cliente|Classe Cliente que engloba os atributos de cada cliente, bem como os pedidos que pode realizar|
+|pedido|envolve os produtos selecionados e o cliente que fez o pedido|
+|pagamento|envolve os tipos de pagamentos disponiveis |
+|Entregador|Classe Entregador que engloba os atributos do entregador, bem como os pedidos que selecionar para entrega|
+|Produto|Classe Produto que engloba o preço, quantidade, id e caracteristicas gerais do produto. Os produtos cadastrados pela farmacia são disponibilizados no catalogo da farmacia |
+|catalogo|Catalogo onde estao disponiveis os produtos da farmacia |
+|Farmacia|Classe Farmacia que engloba as caracteristicas da empresa, bem como seu catalogo disponivel e o pedido que ela selecionará para vender|
 ***
 ![](https://raw.githubusercontent.com/biaduque/RapFarma/master/entregador/fluxos%20principais.png)
 ***
