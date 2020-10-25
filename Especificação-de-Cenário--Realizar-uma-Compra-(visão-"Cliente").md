@@ -35,7 +35,7 @@ Caso de Uso EFETUAR COMPRA/REALIZAR PEDIDO
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50380358052/in/dateposted-public/" title="Casos de uso Isolados - Usuário"><img src="https://live.staticflickr.com/65535/50380358052_cf6b3b707a_c.jpg" width="800" height="511" alt="Casos de uso Isolados - Usuário"></a>
 
 ## Especificação do cenário de Uso- Visão -> Cliente
-## Identificador RF003
+## Identificador RF001
 ***
 Caso de Efetuar Compra/Realizar Pedido  Visão Cliente
 | Nome| Coletar pedido|
@@ -49,7 +49,7 @@ Caso de Efetuar Compra/Realizar Pedido  Visão Cliente
 |Pontos de inclusão|Catálogos, registrar pedidos dos produtos.|
 |Pontos de extensão|Selecionar forma de pagamento.|
 ***
-Fluxo Principal
+## Fluxo Principal
 |Ações do ator| Ações do sistema|
 |--------|-----------|
 |1. Ator realiza o cadastro no aplicativo com seus dados pessoais.|2. Sistema registra o cadastro no banco de dados.|
@@ -57,12 +57,10 @@ Fluxo Principal
 |5. Ator seleciona os produtos que deseja comprar do catálogo.|6. Sistema informa todos os produtos que estão no carrinho.|
 |7. Ator seleciona a opção de finalizar pedido.|8. Sistema informa as opções de pagamento disponíveis.|
 |9. Ator seleciona a opção de pagamento de sua preferência.|10. Sistema abre campos para preencher com os dados da forma de pagamento escolhida.|
-|11. Ator finaliza a compra.|12. Sistema confirma a finalização da compra.|
-|--------------------------|13. Sistema informa que o produto está sendo separado para entrega.|
-|--------------------------|14. Sistema informa que o pedido saiu para a entrega.|
+|11. Ator finaliza a compra.|12. Sistema confirma a finalização da compra.<br/>13. Sistema informa que o produto está sendo separado para entrega.<br/>14. Sistema informa que o pedido saiu para a entrega.|
 |15. Ator recebe o produto|16. Sistema dá baixa no pedido e informa que o pedido foi finalizado.|
 ***
-Fluxos Alternativos<br/>
+## Fluxos Alternativos<br/>
 Fluxo alternativo passo 1: Cadastro.
 |Ações do ator| Ações do sistema|
 |--------|-----------|
@@ -71,16 +69,11 @@ Fluxo alternativo passo 1: Cadastro.
 Fluxo alternativo passo 11: Confirmação de pagamento.
 |Ações do ator| Ações do sistema|
 |--------|-----------|
-|11. Ator finaliza a compra.|12. Sistema informa ao cliente que sua forma de pagamento não foi aceita.|
-|--------|13. Sistema cancela o pedido.|
+|11. Ator finaliza a compra.|12. Sistema informa ao cliente que sua forma de pagamento não foi aceita.<br/>13. Sistema cancela o pedido.|
 ***
-## Identificador RF001
 
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/cliente/caso%20cliente.png)
-***
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/cliente/fluxo%20principal.png)
-***
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/cliente/fluxo%20secundario.png)
+
+
 
 
 
