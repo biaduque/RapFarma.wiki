@@ -28,6 +28,7 @@ Caso de Uso EFETUAR COLETAR PEDIDO/ENTREGAR
 ## Especificação do cenário de Uso- Visão -> Entregador
 ## Identificador RF003
 ***
+Caso de Efetuar Compra/Realizar Pedido  Visão Entregador
 | Nome| Coletar pedido|
 |--------|-----------|
 |Ator|Entregador|
@@ -39,15 +40,22 @@ Caso de Uso EFETUAR COLETAR PEDIDO/ENTREGAR
 |Pontos de inclusão|Pontos de Inclusão	Verificar solicitações de pedidos.|
 |Pontos de extensão|Pontos de Extensão	Receber pela entrega.|
 ***
+Fluxo Principal
 |Ações do ator| Ações do sistema|
 |--------|-----------|
 |1. Ator realiza o cadastro no aplicativo como entregador|2. Sistema registra o cadastro no banco de dados|
-|3. Ator realiza o login no aplicativo com e-mail e senha|4. Sistema busca pelo login realizado
-5. Ator é informado que há pedidos em farmácias próximas a ele para serem entregues
-6. Sistema mostra quais pedidos estão disponíveis para serem retirados.|
+|3. Ator realiza o login no aplicativo com e-mail e senha|4. Sistema busca pelo login realizado <br/>5. Ator é informado que há pedidos em farmácias próximas a ele para serem entregues <br/>6. Sistema mostra quais pedidos estão disponíveis para serem retirados.|
 |7. Ator seleciona Farmácia onde retirará os produtos|8. Sistema informa a qual farmácia se dirigir.|
-|Regras de negócio|RN3, RN6.|
 |9. Ator retira o pedido na farmácia.|10. Sistema informa ao cliente que o pedido está a caminho.|
 |11. Ator atualiza o estado da entrega|12. Sistema declara pedido como finalizado e paga o entregador.|
 ***
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/entregador/fluxo%20secundario.png)
+Fluxos Alternativos<br/>
+Fluxo alternativo passo 1: cadastro
+|Ações do ator| Ações do sistema|
+|--------|-----------|
+|1. Se o ator já possui um cadastro|2. Sistema o direciona para a página de login|
+***
+Fluxo alternativo passo 7: selecionando o pedido
+|Ações do ator| Ações do sistema|
+|--------|-----------|
+|7. Ator seleciona farmácia já selecionada por outro entregador.|8. Sistema informa que já foi selecionada e cancela a solicitação|  
