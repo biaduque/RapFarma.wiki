@@ -4,7 +4,7 @@ grupo: Beatriz Duque, João Pedro, Daniel Faia
 
 <br>
 
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Casos%20de%20uso%20-%20realizando%20um%20pedido%20na%20rapFarma.png)
+![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Diagrama%20de%20casos%20de%20Uso.png)
 
 </br>
 
