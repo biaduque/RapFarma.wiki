@@ -12,7 +12,7 @@ Especificação do cenário realizar venda envolvendo os três atores: Farmácia
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50380358022/in/dateposted-public/" title="Especificação do cenário"><img src="https://live.staticflickr.com/65535/50380358022_d392b2676a_b.jpg" width="1024" height="668" alt="Especificação do cenário">
 *
 ## Especificação ator ENTREGADOR - Interação com o sistema
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/especifica%C3%A7%C3%A3o%20do%20entregador.png)
+![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Especifica%C3%A7%C3%B5es/Especifica%C3%A7%C3%A3o%20-%20Entregador.png)
 *
 ***
 Regras de Negócio – Casos de Uso 
@@ -47,7 +47,7 @@ Caso de Efetuar Compra/Realizar Pedido  Visão Entregador
 |Pontos de inclusão|Pontos de Inclusão	Verificar solicitações de pedidos.|
 |Pontos de extensão|Pontos de Extensão	Receber pela entrega.|
 ***
-Fluxo Principal
+## Fluxo Principal
 |Ações do ator| Ações do sistema|
 |--------|-----------|
 |1. Ator realiza o cadastro no aplicativo como entregador|2. Sistema registra o cadastro no banco de dados|
@@ -56,7 +56,7 @@ Fluxo Principal
 |9. Ator retira o pedido na farmácia.|10. Sistema informa ao cliente que o pedido está a caminho.|
 |11. Ator atualiza o estado da entrega|12. Sistema declara pedido como finalizado e paga o entregador.|
 ***
-Fluxos Alternativos<br/>
+## Fluxos Alternativos<br/>
 Fluxo alternativo passo 1: cadastro
 |Ações do ator| Ações do sistema|
 |--------|-----------|
