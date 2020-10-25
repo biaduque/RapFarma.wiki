@@ -8,5 +8,12 @@
 ## Dicionário de dados
 
 ***
-
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50495530962/in/dateposted-public/" title="dicionario_de_classes"><img src="https://live.staticflickr.com/65535/50495530962_65ef636179_z.jpg" width="463" height="640" alt="dicionario_de_classes">
+| Classe | Descrição |
+|--------|-----------|
+|Cliente|Classe Cliente que engloba os atributos de cada cliente, bem como os pedidos que pode realizar|
+|pedido|envolve os produtos selecionados e o cliente que fez o pedido|
+|pagamento|envolve os tipos de pagamentos disponiveis |
+|Entregador|Classe Entregador que engloba os atributos do entregador, bem como os pedidos que selecionar para entrega|
+|Produto|Classe Produto que engloba o preço, quantidade, id e caracteristicas gerais do produto. Os produtos cadastrados pela farmacia são disponibilizados no catalogo da farmacia |
+|catalogo|Catalogo onde estao disponiveis os produtos da farmacia |
+|Farmacia|Classe Farmacia que engloba as caracteristicas da empresa, bem como seu catalogo disponivel e o pedido que ela selecionará para vender|
