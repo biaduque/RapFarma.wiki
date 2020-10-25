@@ -53,7 +53,8 @@ Fluxo Principal
 |Ações do ator| Ações do sistema|
 |--------|-----------|
 |1. Ator realiza o cadastro no aplicativo com seus dados pessoais.|2. Sistema registra o cadastro no banco de dados.|
-|3. Ator realiza o login no aplicativo com e-mail e senha.|4. Sistema busca pelo login realizado <br/>5. Ator seleciona os produtos que deseja comprar do catálogo. <br/>6. Sistema informa todos os produtos que estão no carrinho.|
+|3. Ator realiza o login no aplicativo com e-mail e senha.|4. Sistema busca pelo login realizado.|
+|5. Ator seleciona os produtos que deseja comprar do catálogo.|6. Sistema informa todos os produtos que estão no carrinho.|
 |7. Ator seleciona a opção de finalizar pedido.|8. Sistema informa as opções de pagamento disponíveis.|
 |9. Ator seleciona a opção de pagamento de sua preferência.|10. Sistema abre campos para preencher com os dados da forma de pagamento escolhida.|
 |11. Ator finaliza a compra.|12. Sistema confirma a finalização da compra.|
