@@ -30,13 +30,14 @@ Caso de Uso EFETUAR COLETAR PEDIDO/ENTREGAR
 ***
 | Nome| Coletar pedido|
 |--------|-----------|
-|Cliente|Classe Cliente que engloba os atributos de cada cliente, bem como os pedidos que pode realizar|
-|pedido|envolve os produtos selecionados e o cliente que fez o pedido|
-|pagamento|envolve os tipos de pagamentos disponiveis |
-|Entregador|Classe Entregador que engloba os atributos do entregador, bem como os pedidos que selecionar para entrega|
-|Produto|Classe Produto que engloba o preço, quantidade, id e caracteristicas gerais do produto. Os produtos cadastrados pela farmacia são disponibilizados no catalogo da farmacia |
-|catalogo|Catalogo onde estao disponiveis os produtos da farmacia |
-|Farmacia|Classe Farmacia que engloba as caracteristicas da empresa, bem como seu catalogo disponivel e o pedido que ela selecionará para vender|
+|Ator|Entregador|
+|Sumário|Coleta o pedido, feito pelo cliente, na farmácia. |
+|Complexidade|Média|
+|Regras de negócio|RN3, RN6.|
+|Pré-condições|Realizar o cadastro/login.|
+|Pós-condições|Coletar o produto pedido.|
+|Pontos de inclusão|Pontos de Inclusão	Verificar solicitações de pedidos.|
+|Pontos de extensão|Pontos de Extensão	Receber pela entrega.|
 ***
 ![](https://raw.githubusercontent.com/biaduque/RapFarma/master/entregador/fluxos%20principais.png)
 ***
