@@ -27,5 +27,5 @@ grupo: Beatriz Duque, João Pedro, Daniel Faia
 
 
 <div class="parent">
-   <a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50349687591/in/dateposted-public/" title="Dicionário de dados"><img src="https://live.staticflickr.com/65535/50349687591_fed35f7202_z.jpg" width="640" height="640" alt="Dicionário de dados">
+   <a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50349687591/in/dateposted-public/" title="Dicionário de dados"><img src="https://live.staticflickr.com/65535/50349687591_bf5f27991a_z.jpg" width="640" height="639" alt="Dicionário de dados">
 </div>
