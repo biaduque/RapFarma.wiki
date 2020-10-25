@@ -13,7 +13,7 @@ Especificação do cenário realizar venda envolvendo os três atores: Farmácia
 
 *
 ## Especificação ator Cliente - Interação com o sistema
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Especifica%C3%A7%C3%A3o-%20cliente.png)
+![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Especifica%C3%A7%C3%B5es/Especifica%C3%A7%C3%A3o%20-%20Cliente.png)
 *
 
 ***
