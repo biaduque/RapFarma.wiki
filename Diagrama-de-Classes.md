@@ -2,7 +2,7 @@
 
 
 ***
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/diagrama%20de%20classes%20-%20RAPFARMA.png)
+![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Diagrama_Bia.vpd.png)
 
 ***
 ## Dicionário de dados
