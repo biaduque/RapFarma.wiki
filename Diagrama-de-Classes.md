@@ -5,6 +5,10 @@
 ![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Diagrama%20de%20classes_1.png)
 
 ***
+## Diagrama de classes com métodos e interfaces
+![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Diagrama%20com%20m%C3%A9todos%20e%20interface%202.png)
+
+***
 ## Dicionário de dados
 
 ***
