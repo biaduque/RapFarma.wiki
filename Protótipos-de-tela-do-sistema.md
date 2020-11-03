@@ -3,6 +3,9 @@
 Protótipos iniciais do sistema da RapFarma, criados através dos casos de uso principais 
 
 ***
+Por: Beatriz Duque, João Pedro, Daniel Faia
+
+***
 ## Casos de uso 
 ![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Diagrama%20de%20casos%20de%20Uso.png)
 
