@@ -18,6 +18,9 @@ Por: João Pedro
 
 ***
 ## Visão entregador -> Verificar Solicitações de Pedidos
-![](https://github.com/biaduque/RapFarma/blob/master/Prot%C3%B3tipo%20de%20Telas/Slide8.PNG)
+![](https://github.com/biaduque/RapFarma/blob/master/Prot%C3%B3tipo%20de%20Telas/Slide10.PNG)
 
+
+## Visão entregador -> Dar baixa da coleta / confirmar entrega
+![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Confirma%C3%A7%C3%A3o%20de%20entrega%202.png)
 ***
