@@ -17,8 +17,11 @@ Por: Beatriz Duque
 ***
 
 ## Visão Farmácia -> Atualizar/Cadastrar Catálogo
-![](https://github.com/biaduque/RapFarma/blob/master/Prot%C3%B3tipo%20de%20Telas/Slide9.PNG)
+![](https://github.com/biaduque/RapFarma/blob/master/Prot%C3%B3tipo%20de%20Telas/Slide11.PNG)
 
+## Visão Farmácia -> Checar Solicitação de Pedido 
+![](https://github.com/biaduque/RapFarma/blob/master/Prot%C3%B3tipo%20de%20Telas/Slide12.PNG)
+![](https://github.com/biaduque/RapFarma/blob/master/Prot%C3%B3tipo%20de%20Telas/Slide13.PNG)
 
 ***
 ## Protótipo INICIAL de design de telas do APLICATIVO RAPFARMA
