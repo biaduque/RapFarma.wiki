@@ -6,7 +6,7 @@ Protótipos iniciais do sistema da RapFarma, criados através dos casos de uso p
 Por: João Pedro
 
 ***
-## Casos de uso 
+## Casos de uso
 ![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Diagrama%20de%20casos%20de%20Uso.png)
 
 ***
