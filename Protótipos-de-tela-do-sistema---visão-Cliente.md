@@ -17,8 +17,8 @@ Por: Daniel Faia
 ***
 
 ## Visão Cliente -> Realizar Pedido
-![](https://github.com/biaduque/RapFarma/blob/master/Prot%C3%B3tipo%20de%20Telas/Slide5.PNG)
-![](https://github.com/biaduque/RapFarma/blob/master/Prot%C3%B3tipo%20de%20Telas/Slide6.PNG)
 ![](https://github.com/biaduque/RapFarma/blob/master/Prot%C3%B3tipo%20de%20Telas/Slide7.PNG)
+![](https://github.com/biaduque/RapFarma/blob/master/Prot%C3%B3tipo%20de%20Telas/Slide8.PNG)
+![](https://github.com/biaduque/RapFarma/blob/master/Prot%C3%B3tipo%20de%20Telas/Slide9.PNG)
 
 ***
