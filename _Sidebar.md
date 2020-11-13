@@ -1,7 +1,7 @@
 # Menu RapFarma
 ***
 ### _Apresentação_
-* [Home][home]
+* [Home]
 * [Sobre o Projeto] 
 * [Integrantes do Grupo] 
 ### _FLuxograma e Etapas_
@@ -9,9 +9,9 @@
 ### _Casos de Uso_
 * [Casos de Uso] 
 ### _Especificações_
-* [Especificação de Cenário Realizar uma Compra (visão "Cliente")][Especificação de Cenário Realizar uma Compra (visão "Cliente")]
-* [Especificação de Cenário Realizar Venda (Visão "Farmácia")][Especificação de Cenário Realizar Venda (Visão "Farmácia")]
-* [Especificação do Cenário Entregar o pedido (Visão "Entregador")][Especificação do Cenário Entregar o pedido (Visão "Entregador")]
+* [Especificação de Cenário Realizar uma Compra (visão "Cliente")]
+* [Especificação de Cenário Realizar Venda (Visão "Farmácia")]
+* [Especificação do Cenário Entregar o pedido (Visão "Entregador")]
 ### _Diagrama de classes_
 * [Diagrama de classes do Negócio] 
 ### _Diagrama de Sequências_
@@ -24,7 +24,7 @@
 * [Protótipos de tela do sistema visão Entregador] 
 
 
-[home]: https://github.com/biaduque/RapFarma/wiki
+[Home]: https://github.com/biaduque/RapFarma/wiki
 [Sobre o projeto]: https://github.com/biaduque/RapFarma/wiki/Sobre-o-projeto
 [Integrantes do Grupo]: https://github.com/biaduque/RapFarma/wiki/Integrantes-do-Grupo
 
