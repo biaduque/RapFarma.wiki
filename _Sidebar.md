@@ -5,7 +5,7 @@
 * [Sobre o Projeto] 
 * [Integrantes do Grupo] 
 ### _FLuxograma e Etapas_
-* [Fluxograma e etapas da aplicação] [Fluxograma e etapas da aplicação]
+* [Fluxograma e etapas da aplicação]
 ### _Casos de Uso_
 * [Casos de Uso] 
 ### _Especificações_
