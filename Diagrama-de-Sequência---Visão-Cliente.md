@@ -5,9 +5,11 @@ Diagrama de Sequência inicial dos casos de Uso referente ao Ator Cliente, elabo
 
 1. Cliente busca farmácia
 2. Sistema retorna a farmácia e seu catálogo com produtos disponíveis
-3. Cliente seleciona produtos e adiciona em sua sacola
-4. Sistema retorna o pedido para o cliente 
-5. Cliente realiza o pagamento
-6. Sistema retorna tela com pagamento efetuado
+3. Cliente inicia um novo pedido 
+4. Sistema retorna tela com produtos disponíveis
+5. Cliente seleciona produtos
+6. Sistema retorna o pedido para o cliente 
+7. Cliente realiza o pagamento
+8. Sistema retorna tela com pagamento efetuado
 
 ![](https://github.com/biaduque/RapFarma/blob/master/Diagrama%20de%20Sequ%C3%AAncia%20-%20cliente%201.2.png)
