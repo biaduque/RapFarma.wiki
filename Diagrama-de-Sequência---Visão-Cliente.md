@@ -12,4 +12,9 @@ Diagrama de Sequência inicial dos casos de Uso referente ao Ator Cliente, elabo
 7. Cliente realiza o pagamento
 8. Sistema retorna tela com pagamento efetuado
 
-![](https://github.com/biaduque/RapFarma/blob/master/Diagrama%20de%20Sequ%C3%AAncia%20-%20cliente%201.2.png)
+## Diagrama de sequência -> fronteira 
+![](https://github.com/biaduque/RapFarma/blob/master/Diagrama%20de%20sequencia%20-%20cliente%20-%20fronteira.png)
+## Diagrama de sequência -> completo
+![](https://github.com/biaduque/RapFarma/blob/master/Diagrama%20de%20sequencia%20-%20cliente.png)
+## Diagrama de  classe de PROJETO gerado
+![](https://github.com/biaduque/RapFarma/blob/master/Diagrama%20de%20classe%20de%20projeto%20-%20cliente.png)
