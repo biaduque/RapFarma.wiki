@@ -3,6 +3,8 @@
 Diagrama de Sequência inicial dos casos de Uso referente ao Ator Cliente, elaborado tendo como base o diagrama de classes do Negócio
 ## Uso: Fazer pedido
 
+![](https://github.com/biaduque/RapFarma/blob/master/caso%20de%20uso%20-%20cliente.png)
+
 1. Cliente busca farmácia
 2. Sistema retorna a farmácia e seu catálogo com produtos disponíveis
 3. Cliente inicia um novo pedido 
