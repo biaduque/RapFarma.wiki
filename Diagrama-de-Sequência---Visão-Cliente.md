@@ -1,6 +1,6 @@
 ## Feito Por: Beatriz Duque: 31906621
 
-Diagrama de Sequência inicial dos casos de Uso referente ao Ator Cliente, elaborado tendo como base o diagrama de classes do Negócio
+Diagrama de Sequência dos casos de Uso referente ao Ator Cliente, elaborado tendo como base o diagrama de classes do Negócio
 ## Uso: Fazer pedido
 
 ![](https://github.com/biaduque/RapFarma/blob/master/caso%20de%20uso%20-%20cliente.png)
