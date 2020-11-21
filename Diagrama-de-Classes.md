@@ -16,7 +16,7 @@
 |--------|-----------|
 |Cliente|Classe Cliente que engloba os atributos de cada cliente, bem como os pedidos que pode realizar|
 |pedido|envolve os produtos selecionados e o cliente que fez o pedido|
-|pagamento|envolve os tipos de pagamentos disponiveis |
+|pagamento|envolve os tipos de pagamentos disponíveis, tanto para o cliente (que paga) quanto para o Entregador ou Farmacia (recebem) |
 |Entregador|Classe Entregador que engloba os atributos do entregador, bem como os pedidos que selecionar para entrega|
 |Produto|Classe Produto que engloba o preço, quantidade, id e caracteristicas gerais do produto. Os produtos cadastrados pela farmacia são disponibilizados no catalogo da farmacia |
 |catalogo|Catalogo onde estao disponiveis os produtos da farmacia |
