@@ -5,14 +5,14 @@ Diagrama de Sequência dos casos de Uso referente ao Ator Farmácia, elaborado t
 
 ## Uso: Selecionar Pedido para venda
 
+
+![](https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20farmacia/caso%20de%20uso%20-%20farmacia.png)
+
 1. Farmácia abre painel de pedidos
 2. Sistema retorna painel com todos os pedidos feitos para seu estabelecimento
 3. Farmácia seleciona um pedido
 4. Sistema retorna o deposito do pagamento à Farmácia 
 5. Farmácia atualiza status do produto para "pronto para retirada"
-
-![](https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20farmacia/caso%20de%20uso%20-%20farmacia.png)
-
 
 ## Diagrama de sequência -> fronteira 
 ![](https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20farmacia/Diagrama%20de%20sequencia%20fronteira%20-%20farmacia.png)
