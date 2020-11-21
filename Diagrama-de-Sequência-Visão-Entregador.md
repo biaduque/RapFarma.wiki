@@ -1,7 +1,14 @@
 ## Feito Por: João Pedro Leite Belforti: 31954162
 
 Diagrama de Sequência inical dos casos de Uso referente ao Ator Entregador, elaborado tendo como base o diagrama de classes do Negócio
+
 ## Uso: Selecionar Pedido para entrega
+
+1. Entregador confirma coleta do pedido no aplicativo
+2. Sistema atualiza status do pedido para "enviando"
+3. Entregador confirma a entrega no aplicativo 
+4. Sistema libera pagamento ao entregador
+
 ![](https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20entregador/caso%20de%20uso%20-%20entregador1.png)
 
 ## Diagrama de sequência -> fronteira 
