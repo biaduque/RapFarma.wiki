@@ -19,4 +19,4 @@ Diagrama de Sequência dos casos de Uso referente ao Ator Cliente, elaborado ten
 ## Diagrama de sequência -> completo
 ![](https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20cliente/Diagrama%20de%20sequencia%20-%20cliente1.0.png)
 ## Diagrama de  classe de PROJETO gerado
-![](https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20cliente/Diagrama%20de%20classe%20de%20projeto%20-%20cliente1.0.png)
+![](https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20cliente/Diagrama%20de%20classe%20de%20projeto%20-%20cliente1.2.png)
