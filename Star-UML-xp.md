@@ -4,7 +4,7 @@
 Essa página contém os arquivos gerados no star UML conforme proposto em aula pelo professor 
 </br>
 
-________________________________________________________![](https://github.com/biaduque/RapFarma/blob/master/4.Projeto%20STAR%20UML/logo-%20star%20UML.png)
+![](https://github.com/biaduque/RapFarma/blob/master/4.Projeto%20STAR%20UML/logo-%20star%20UML.png)
 
 </br>
 Como mostrado no arquivo abaixo, foram criados diversos modelos, de acordo com a necessidade de cada diagrama elaborado.
