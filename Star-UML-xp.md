@@ -1,15 +1,40 @@
-# Star UML Experience
-
+# Experiência do Grupo com o aplicativo STAR UML  
 ***
+
 Essa página contém os arquivos gerados no star UML conforme proposto em aula pelo professor 
 </br>
 
+________________________________________________________![](https://github.com/biaduque/RapFarma/blob/master/4.Projeto%20STAR%20UML/logo-%20star%20UML.png)
+
+</br>
 Como mostrado no arquivo abaixo, foram criados diversos modelos, de acordo com a necessidade de cada diagrama elaborado.
 
 ***
 
 # Arquivos gerados
-![](https://github.com/biaduque/RapFarma/blob/master/4.Projeto%20STAR%20UML/arquivos%20UML.png)
+![](https://github.com/biaduque/RapFarma/blob/master/4.Projeto%20STAR%20UML/arquivos%20gerados%20UML.png)
+
+</br>
+
+|Arquivos|Descrição|
+|--------|-----------|
+|Main|Diagrama de classes do NEGÓCIO|
+|Casos de Uso|Casos de Uso do NEGÓCIO|
+|Realizar Pedido|Diagrama de sequência -> Visão Cliente|
+|ClassDiagram Cliente|Diagrama de classes do projeto gerado a partir do diagrama de sequência visão cliente|
+|Checar Solicitação de pedido|Diagrama de sequência -> Visão Farmácia |
+|ClassDiagram Farmácia |Diagrama de classes do projeto gerado a partir do diagrama de sequência visão Farmácia|
+|Verificar Solicitação|Diagrama de sequência -> Visão Entregador|
+|ClassDiagram Entregador |Diagrama de classes do projeto gerado a partir do diagrama de sequência visão Entregador|
+
+</br>
+
+Note que foram criados diagramas de sequências para os principais casos de uso do sistema.
+
+
+
+
+
 ## Casos de Uso do sistema
 ![](https://github.com/biaduque/RapFarma/blob/master/4.Projeto%20STAR%20UML/Casos%20de%20uso%20-SUML.png)
 ## Diagrama de Classe do Sistema 
