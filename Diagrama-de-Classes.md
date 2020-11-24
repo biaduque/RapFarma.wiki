@@ -6,7 +6,7 @@
 
 ***
 ## Diagrama de classes com métodos e interfaces
-![](https://github.com/biaduque/RapFarma/blob/master/Diagrama%20com%20m%C3%A9todos%20e%20interface%205.1.png)
+![](https://github.com/biaduque/RapFarma/blob/master/Diagrama%20com%20m%C3%A9todos%20e%20interface%205.2.png)
 
 ***
 ## Dicionário de dados
