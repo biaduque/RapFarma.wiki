@@ -2,7 +2,7 @@
 
 Diagrama de Sequência dos casos de Uso referente ao Ator Entregador, elaborado tendo como base o diagrama de classes do Negócio.
 
-## Uso: Selecionar Pedido para entrega.
+## Uso: Selecionar Pedido para entrega
 
 1. Entregador confirma coleta do pedido no aplicativo
 2. Sistema atualiza status do pedido para "enviando"
