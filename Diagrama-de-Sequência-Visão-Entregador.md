@@ -16,4 +16,4 @@ Diagrama de Sequência dos casos de Uso referente ao Ator Entregador, elaborado 
 ## Diagrama de sequência -> completo
 ![](https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20entregador/diagrama%20de%20sequencia%20-%20entregador.png)
 ## Diagrama de  classe de PROJETO gerado
-![](https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20entregador/diagrama%20de%20classes%20projeto%20-%20entregador.png)
+![](https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20entregador/Diagrama%20de%20classe%20projeto%20-%20entregador.png)
