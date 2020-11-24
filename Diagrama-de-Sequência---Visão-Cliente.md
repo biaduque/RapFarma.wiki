@@ -3,7 +3,10 @@
 Diagrama de Sequência dos casos de Uso referente ao Ator Cliente, elaborado tendo como base o diagrama de classes do Negócio
 ## Uso: Fazer pedido
 
-![](https://github.com/biaduque/RapFarma/blob/master/caso%20de%20uso%20-%20cliente.png)
+<p align="center">
+  <img width="460" height="400" src="https://github.com/biaduque/RapFarma/blob/master/caso%20de%20uso%20-%20cliente.png">
+</p>
+
 
 1. Cliente busca farmácia
 2. Sistema retorna a farmácia e seu catálogo com produtos disponíveis
@@ -19,4 +22,7 @@ Diagrama de Sequência dos casos de Uso referente ao Ator Cliente, elaborado ten
 ## Diagrama de sequência -> completo
 ![](https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20cliente/Diagrama%20de%20sequencia%20-%20cliente1.2.png)
 ## Diagrama de  classe de PROJETO gerado
-![](https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20cliente/Diagrama%20de%20classe%20de%20projeto%20-%20cliente1.3.png)
+
+<p align="center">
+  <img width="680" height="640" src="https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20cliente/Diagrama%20de%20classe%20de%20projeto%20-%20cliente1.3.png">
+</p>
