@@ -19,4 +19,4 @@ Diagrama de Sequência dos casos de Uso referente ao Ator Farmácia, elaborado t
 ## Diagrama de sequência -> completo
 ![](https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20farmacia/Diagrama%20de%20sequencia%20-%20farmacia.png)
 ## Diagrama de  classe de PROJETO gerado
-![](https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20farmacia/Diagrama%20de%20classe%20-%20farmacia.png)
+![](https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20farmacia/Diagrama%20de%20classe%20de%20projeto%20-%20farmacia.png)
