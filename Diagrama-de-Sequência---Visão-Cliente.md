@@ -24,5 +24,5 @@ Diagrama de Sequência dos casos de Uso referente ao Ator Cliente, elaborado ten
 ## Diagrama de  classe de PROJETO gerado
 
 <p align="center">
-  <img width="680" height="640" src="https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20cliente/Diagrama%20de%20classe%20de%20projeto%20-%20cliente1.3.png">
+  <img width="580" height="540" src="https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20cliente/Diagrama%20de%20classe%20de%20projeto%20-%20cliente1.3.png">
 </p>
