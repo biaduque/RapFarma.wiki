@@ -3,7 +3,7 @@
 Diagrama de Sequência dos casos de Uso referente ao Ator Farmácia, elaborado tendo como base o diagrama de classes do Negócio.
 
 
-## Uso: Selecionar Pedido para venda.
+## Uso: Selecionar Pedido para venda
 
 
 ![](https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20farmacia/caso%20de%20uso%20-%20farmacia.png)
