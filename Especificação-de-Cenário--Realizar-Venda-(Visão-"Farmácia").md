@@ -31,8 +31,8 @@ Regras de Negócio – Casos de Uso
 
 ## Diagrama de Casos de Uso 
 Caso de Uso REALIZAR VENDA/SEPARAR PEDIDO
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50380177556/in/dateposted-public/" title="Casos de uso Isolados - Farmácia"><img src="https://live.staticflickr.com/65535/50380177556_23ef9c3631_z.jpg" width="640" height="409" alt="Casos de uso Isolados - Farmácia">
-***
+<br>
+![](https://github.com/biaduque/RapFarma/blob/master/Especifica%C3%A7%C3%B5es/Especifica%C3%A7%C3%B5es/uso%20farm%C3%A1cia.png)
 
 <br> 
 
