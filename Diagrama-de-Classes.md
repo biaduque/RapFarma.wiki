@@ -2,11 +2,11 @@
 
 
 ***
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Diagrama%20de%20classes_1.png)
+![](https://github.com/biaduque/RapFarma/blob/master/Diagrama%20de%20classes%20sem%20opera%C3%A7%C3%B5es.png)
 
 ***
-## Diagrama de classes com métodos e interfaces
-![](https://github.com/biaduque/RapFarma/blob/master/Diagrama%20com%20m%C3%A9todos%20e%20interface%205.2.png)
+## Diagrama de classes com métodos
+![](https://github.com/biaduque/RapFarma/blob/master/Diagrama%20de%20classes%20atualizado%201.0.png)
 
 ***
 ## Dicionário de dados
