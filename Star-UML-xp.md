@@ -38,7 +38,7 @@ Note que foram criados diagramas de sequências para os principais casos de uso 
 ## Casos de Uso do sistema
 ![](https://github.com/biaduque/RapFarma/blob/master/4.Projeto%20STAR%20UML/Casos%20de%20uso%20-SUML.png)
 ## Diagrama de Classe do Sistema 
-![](https://github.com/biaduque/RapFarma/blob/master/4.Projeto%20STAR%20UML/Diagrama%20de%20classes%201.0%20-%20SUML.png)
+![](https://github.com/biaduque/RapFarma/blob/master/Diagrama%20de%20classes%201.1%20-%20SUML.png)
 </br>
 
 confira o diagrama de classes **final** em: [Diagrama de classes do Negócio](https://github.com/biaduque/RapFarma/wiki/Diagrama-de-Classes)
