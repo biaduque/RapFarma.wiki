@@ -12,7 +12,7 @@ Especificação do cenário realizar venda envolvendo os três atores: Farmácia
 ![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Especifica%C3%A7%C3%A3o%20do%20cen%C3%A1rio.png)
 *
 ## Especificação ator ENTREGADOR - Interação com o sistema
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Especifica%C3%A7%C3%B5es/Especifica%C3%A7%C3%A3o%20-%20Entregador.png)
+![](https://github.com/biaduque/RapFarma/blob/master/Especifica%C3%A7%C3%B5es/Especifica%C3%A7%C3%B5es/Diagrama%20de%20Especifica%C3%A7%C3%A3o%20-%20Entregador.png)
 *
 ***
 Regras de Negócio – Casos de Uso 
@@ -52,10 +52,10 @@ Caso de Efetuar Compra/Realizar Pedido  Visão Entregador
 |Ações do ator| Ações do sistema|
 |--------|-----------|
 |1. Ator realiza o cadastro no aplicativo como entregador|2. Sistema registra o cadastro no banco de dados|
-|3. Ator realiza o login no aplicativo com e-mail e senha|4. Sistema busca pelo login realizado |
-|5. Ator verifica solicitações de pedidos e seleciona um para retirar|6. Sistema retorna o endereço da farmácia| Sistema mostra quais pedidos estão disponíveis para serem retirados.|
-|7. Ator confirma Coleta|8. Sistema informa atualiza o status do pedido. <br> 9. Sistema informa ao cliente que o pedido está a caminho.|
-|10. Ator atualiza o estado da entrega|11. Sistema declara pedido como finalizado <br> 12. Sistema libera pagamento do entregador|
+|3. Ator realiza o login no aplicativo com e-mail e senha|4. Sistema busca pelo login realizado <br> 5. Sistema informa pedidos disponíveis |
+|6. Ator verifica solicitações de pedidos e seleciona um para retirar|7. Sistema retorna o endereço da farmácia| Sistema mostra quais pedidos estão disponíveis para serem retirados.|
+|8. Ator confirma Coleta|9. Sistema informa atualiza o status do pedido. <br> 10. Sistema informa ao cliente que o pedido está a caminho.|
+|11. Ator atualiza o estado da entrega|12. Sistema declara pedido como finalizado <br> 13. Sistema libera pagamento do entregador|
 ***
 ## Fluxos Alternativos<br/>
 Fluxo alternativo passo 1: cadastro
