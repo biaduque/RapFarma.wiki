@@ -52,9 +52,10 @@ Caso de Efetuar Compra/Realizar Pedido  Visão Entregador
 |Ações do ator| Ações do sistema|
 |--------|-----------|
 |1. Ator realiza o cadastro no aplicativo como entregador|2. Sistema registra o cadastro no banco de dados|
-|3. Ator realiza o login no aplicativo com e-mail e senha|4. Sistema busca pelo login realizado <br/>5. Ator é informado que há pedidos em farmácias próximas a ele para serem entregues <br/>6. Sistema mostra quais pedidos estão disponíveis para serem retirados.|
-|7. Ator seleciona Farmácia onde retirará os produtos|8. Sistema informa a qual farmácia se dirigir. <br> 9. Sistema informa ao cliente que o pedido está a caminho.|
-|10. Ator atualiza o estado da entrega|11. Sistema declara pedido como finalizado e paga o entregador.|
+|3. Ator realiza o login no aplicativo com e-mail e senha|4. Sistema busca pelo login realizado |
+|5. Ator verifica solicitações de pedidos e seleciona um para retirar|6. Sistema retorna o endereço da farmácia| Sistema mostra quais pedidos estão disponíveis para serem retirados.|
+|7. Ator confirma Coleta|8. Sistema informa atualiza o status do pedido. <br> 9. Sistema informa ao cliente que o pedido está a caminho.|
+|10. Ator atualiza o estado da entrega|11. Sistema declara pedido como finalizado <br> 12. Sistema libera pagamento do entregador|
 ***
 ## Fluxos Alternativos<br/>
 Fluxo alternativo passo 1: cadastro
