@@ -30,9 +30,10 @@ Regras de Negócio – Casos de Uso
 |RN6|Os entregadores recebem o valor da corrida diretamente da farmácia.|
 ***
 
-Diagrama de Casos de Uso 
+### Diagrama de Casos de Uso 
 Caso de Uso EFETUAR COMPRA/REALIZAR PEDIDO
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50380358052/in/dateposted-public/" title="Casos de uso Isolados - Usuário"><img src="https://live.staticflickr.com/65535/50380358052_cf6b3b707a_c.jpg" width="800" height="511" alt="Casos de uso Isolados - Usuário"></a>
+<br>
+![](https://github.com/biaduque/RapFarma/blob/master/Especifica%C3%A7%C3%B5es/Especifica%C3%A7%C3%B5es/uso%20cliente.png)
 
 ## Especificação do cenário de Uso- Visão -> Cliente
 ## Identificador RF001
