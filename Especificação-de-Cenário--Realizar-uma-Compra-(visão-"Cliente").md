@@ -1,4 +1,4 @@
-# Especificação do Cenário de Uso.
+# Especificação do Cenário de Uso
 <br> 
 
 _Feito por: Daniel Faia - 31932029_
