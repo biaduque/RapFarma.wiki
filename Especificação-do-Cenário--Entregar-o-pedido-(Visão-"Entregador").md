@@ -30,8 +30,9 @@ Regras de Negócio – Casos de Uso
 
 Diagrama de Casos de Uso 
 Caso de Uso EFETUAR COLETAR PEDIDO/ENTREGAR
-</br>
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50379478833/in/dateposted-public/" title="Casos de uso Isolados - Entregador"><img src="https://live.staticflickr.com/65535/50379478833_d741b12549_c.jpg" width="800" height="511" alt="Casos de uso Isolados - Entregador"></a>
+<br>
+![](https://github.com/biaduque/RapFarma/blob/master/Especifica%C3%A7%C3%B5es/Especifica%C3%A7%C3%B5es/uso%20entregador.png)
+
 ## Especificação do cenário de Uso- Visão -> Entregador
 ## Identificador RF003
 ***
