@@ -56,9 +56,7 @@ Caso de Efetuar Compra/Realizar Pedido  Visão Cliente
 |3. Ator realiza o login no aplicativo com e-mail e senha.|4. Sistema busca pelo login realizado.|
 |5. Ator seleciona os produtos que deseja comprar do catálogo.|6. Sistema informa todos os produtos que estão no carrinho.|
 |7. Ator seleciona a opção de finalizar pedido.|8. Sistema informa as opções de pagamento disponíveis.|
-|9. Ator seleciona a opção de pagamento de sua preferência.|10. Sistema abre campos para preencher com os dados da forma de pagamento escolhida.|
-|11. Ator finaliza a compra.|12. Sistema confirma a finalização da compra.<br/>13. Sistema informa que o produto está sendo separado para entrega.<br/>14. Sistema informa que o pedido saiu para a entrega.|
-|15. Ator recebe o produto|16. Sistema dá baixa no pedido e informa que o pedido foi finalizado.|
+|9. Ator seleciona a opção de pagamento de sua preferência.|10. Sistema abre campos para preencher com os dados da forma de pagamento escolhida. <br> 11.Sistema confirma a finalização da compra.|
 ***
 ## Fluxos Alternativos<br/>
 Fluxo alternativo passo 1: Cadastro.
