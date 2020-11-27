@@ -63,9 +63,8 @@ Caso de Realizar Venda –> Visão Farmácia
 |3. Ator atualiza/cadastra produtos em seu catálogo de produtos virtual.|4. Sistema exibe e atualiza o banco de dados separado para este ator e seu catálogo de produtos|
 |5. Ator checa o recebimento de pedidos.|6. Sistema informa o pedido recebido para a fármacia |
 |7. Confirma o recebimento do pedido|8. Sistema informa ao cliente que fez o pedido que este foi aprovado e está pronto para ser pago|
-|9. Aguarda o pagamento |10. Sistema transfere o pagamento à carteira virtual da farmácia|
-|11. Aguarda a retirada do entregador |12. Sistema informa como disponivel o produto para entregadores disponiveis|
-|13. Atualiza o status do pedido|14. Sistema atualiza o status do pedido para ENCAMINHADO exibindo uma mensagem ao cliente|
+|9. Aguarda o pagamento |10. Sistema transfere o pagamento à carteira virtual da farmácia <br> 11. Sistema informa como disponivel o produto para entregadores disponiveis|
+|12. Atualiza o status do pedido|13. Sistema atualiza o status do pedido para ENCAMINHADO exibindo uma mensagem ao cliente|
 
 ## Fluxo Alternativo
 
