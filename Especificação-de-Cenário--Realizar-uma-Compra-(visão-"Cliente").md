@@ -5,7 +5,7 @@ _Feito por: Daniel Faia - 31932029_
 
 </br>
  
-## Ator: Cliente 
+## Ator: Cliente.
 ***
 Especificação do Cenário – Realizar Venda 
 Especificação do cenário realizar venda envolvendo os três atores: Farmácia, cliente e entregador.
