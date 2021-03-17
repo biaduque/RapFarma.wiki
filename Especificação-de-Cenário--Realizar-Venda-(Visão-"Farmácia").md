@@ -27,6 +27,9 @@ Regras de Negócio – Casos de Uso
 |RN4|As farmácias devem concordar com os impostos e taxas do aplicativo, cadastrando sua carteira virtual no mesmo.|
 |RN5|Os usuários clientes efetuam o pagamento diretamente ao aplicativo e este encaminha o pagamento (descontando impostos e taxas) à farmácia.|
 |RN6|Os entregadores recebem o valor da corrida diretamente da farmácia.|
+|RN7|Os dados dos usuários devem ser criptografados e protegidos.|
+|RN8|Os usuários devem aceitar os termos e condições de uso do aplicativo no momento do cadastro.|
+
 ***
 
 ## Diagrama de Casos de Uso 
