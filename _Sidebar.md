@@ -5,6 +5,7 @@
 * [Sobre o Projeto] 
 * [Integrantes do Grupo] 
 * [video]
+* [canvas e apresentação] 
 ### _FLuxograma e Etapas_
 * [Fluxograma e etapas da aplicação]
 ### _Casos de Uso_
@@ -26,6 +27,7 @@
 ### _Star UML Experience_
 * [Experiência com o APP]
 
+[canvas e apresentacao]: https://github.com/biaduque/RapFarma/wiki/Canvas
 [Home]: https://github.com/biaduque/RapFarma/wiki
 [Sobre o projeto]: https://github.com/biaduque/RapFarma/wiki/Sobre-o-projeto
 [Integrantes do Grupo]: https://github.com/biaduque/RapFarma/wiki/Integrantes-do-Grupo
