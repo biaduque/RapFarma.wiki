@@ -1,0 +1,18 @@
+**A seguir, confira o canvas e o planejamento do Projeto Rapfarma. Para conseguir visualizar com uma maior qualidade, entre no link indicado no final da pagina.**
+
+
+
+***
+
+
+<p align="center">
+  <a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50999433570/in/dateposted-public/" title="Aplicativo"><img src="https://live.staticflickr.com/65535/50999433570_1a032888fd_b.jpg" width="1024" height="742" alt="Aplicativo"></a>
+</p>
+
+***
+
+<p align="center">
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50999435480/in/dateposted-public/" title="planejamento do projeto"><img src="https://live.staticflickr.com/65535/50999435480_42be413a5e_o.png" width="903" height="1936" alt="planejamento do projeto"></a>
+</p>
+
+Confira aqui o arquivo completo para que possa ler e analisar! https://www.figma.com/file/n9EZXxnZGjZP0DgfuepmCq/Untitled?node-id=0%3A1
