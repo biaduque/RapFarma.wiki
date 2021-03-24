@@ -22,3 +22,8 @@ desenvolvimento e programação.
 * Formação Acadêmica: ciência da computação UNIVERSISDADE Presbiteriana Mackenzie 2019-2022 (cursando)
 * línguas: Inglês Fluente
 * competências: conhecimento intermediário em programação e Pacote Office básico, conhecimento básico em design gráfico
+### Marcos Paulo Hideki Onishi
+* email: marcospauloonishi@gmail.com
+* Formação Acadêmica: - Ensino Médio Integrado ao Técnico em Programação de Jogos Digitais - FECAP 2015-2017 / Ciência da Computação UNIVERSIDADE Presbiteriana Mackenzie 2019-2022 (Cursando)
+* Línguas: Inglês Intermediário, Espanhol Básico, Português Fluente
+* Competências: Conhecimento Intermediário em Programação e Desenvolvimento, conhecimento avançado do pacote Office e design gráfico. 
