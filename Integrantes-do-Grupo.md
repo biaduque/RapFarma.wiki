@@ -17,3 +17,8 @@ desenvolvimento e programação.
 /- ciência da computação UNIVERSISDADE Presbiteriana Mackenzie 2019-2022 (cursando)
 * línguas: Inglês Intermediário
 * competências: conhecimento intermediário em programação e desenvolvimento web, Conhecimento básico Photoshop e pacote office básico.
+### Felipe Pereira Pinho
+* email: felipe_pinho8@hotmail.com
+* Formação Acadêmica: ciência da computação UNIVERSISDADE Presbiteriana Mackenzie 2019-2022 (cursando)
+* línguas: Inglês Fluente
+* competências: conhecimento intermediário em programação e Pacote Office básico, conhecimento básico em design gráfico
