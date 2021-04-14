@@ -1,6 +1,6 @@
 # Diagrama de casos de uso
 
-grupo: Beatriz Duque, João Pedro, Daniel Faia
+grupo: Beatriz Duque, João Pedro, Daniel Faia, Marcos Paulo e Felipe Pereira Pinho
 
 <br>
 
