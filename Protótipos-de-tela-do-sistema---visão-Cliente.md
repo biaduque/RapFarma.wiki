@@ -2,21 +2,23 @@
 Protótipos iniciais do sistema da RapFarma, criados através dos casos de uso principais.
 
 
-***
+
+*** 
 ## Casos de uso 
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Diagrama%20de%20casos%20de%20Uso.png)
+![](https://github.com/biaduque/RapFarma/blob/master/3.%20Casos%20de%20Uso/Diagrama%20de%20casos%20de%20Uso.png)
+
 
 ***
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Prot%C3%B3tipo%20de%20Telas/Slide1.PNG)
-![](https://github.com/biaduque/RapFarma/blob/master/Prot%C3%B3tipo%20de%20Telas/Slide2.PNG)
-![](https://github.com/biaduque/RapFarma/blob/master/Prot%C3%B3tipo%20de%20Telas/Slide3.PNG)
-![](https://github.com/biaduque/RapFarma/blob/master/cadastro%20-%20cliente.png)
+![](https://github.com/biaduque/RapFarma/blob/master/7.%20Prototipo%20de%20Telas/Slide1.png)
+![](https://github.com/biaduque/RapFarma/blob/master/7.%20Prototipo%20de%20Telas/Slide2.png)
+![](https://github.com/biaduque/RapFarma/blob/master/7.%20Prototipo%20de%20Telas/Slide3.png)
+![](https://github.com/biaduque/RapFarma/blob/master/7.%20Prototipo%20de%20Telas/Visao%20Cliente/Slide4%20-%20cadastro%20-%20cliente.png)
 
 ***
 
 ## Visão Cliente -> Realizar Pedido
-![](https://github.com/biaduque/RapFarma/blob/master/Prot%C3%B3tipo%20de%20Telas/Slide7.PNG)
-![](https://github.com/biaduque/RapFarma/blob/master/Prot%C3%B3tipo%20de%20Telas/Slide8.PNG)
-![](https://github.com/biaduque/RapFarma/blob/master/Prot%C3%B3tipo%20de%20Telas/Slide9.PNG)
+![](https://github.com/biaduque/RapFarma/blob/master/7.%20Prototipo%20de%20Telas/Visao%20Cliente/Slide5%20-%20pedido%20-%20cliente.png)
+![](https://github.com/biaduque/RapFarma/blob/master/7.%20Prototipo%20de%20Telas/Visao%20Cliente/Slide6%20-%20pedido%20-%20cliente.png)
+![](https://github.com/biaduque/RapFarma/blob/master/7.%20Prototipo%20de%20Telas/Visao%20Cliente/Slide7%20-%20pedido%20-%20cliente.png)
 
 ***
