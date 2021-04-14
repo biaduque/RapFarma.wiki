@@ -60,7 +60,7 @@ Por fim, tendo estes arquivos como base, fora gerado o **diagrama de SEQUÊNCIA*
 Confira nos links abaixo: 
 * [Diagrama de Sequência- Visão Cliente](https://github.com/biaduque/RapFarma/wiki/Diagrama-de-Sequ%C3%AAncia---Vis%C3%A3o-Cliente)
 * [Diagrama de Sequência- Visão Farmácia](https://github.com/biaduque/RapFarma/wiki/Diagrama-de-Sequ%C3%AAncia-Vis%C3%A3o-Farm%C3%A1cia)
-* [Diagrama de Sequência- Visão Entregador](https://github.com/biaduque/RapFarma/wiki/Prot%C3%B3tipos-de-tela-do-sistema---vis%C3%A3o-Entregador)
+* [Diagrama de Sequência- Visão Entregador](https://github.com/biaduque/RapFarma/wiki/Diagrama-de-Sequ%C3%AAncia-Vis%C3%A3o-Entregador)
 </br>
 
 Os diagramas de classe de Projeto foram gerados através das classes de fronteira e também de controle, com a própria ferramenta do aplicativo STAR UML:
