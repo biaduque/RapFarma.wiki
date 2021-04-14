@@ -19,4 +19,4 @@ O PDF com a descrição do do fluxograma se encontra no repositório desta wiki.
 *  Usuário - se cadastra no aplicativo para que seja possível realizar o pedido dos produtos. - realiza o pagamento de acordo com a forma desejada.
 
 4) Identifique as informações de entrada e saída de cada atividade de negócio
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50321188511/in/dateposted-public/" title="tabelas"><img src="https://live.staticflickr.com/65535/50321188511_a9556de3f3_z.jpg" width="495" height="637" alt="tabelas"></a>
+<a data-flickr-embed="true" href="https://github.com/biaduque/RapFarma/blob/master/2.%20Fluxograma%20e%20Etapas/Informacoes%20de%20entrada%20e%20saida.png" title="tabelas"><img src="https://github.com/biaduque/RapFarma/blob/master/2.%20Fluxograma%20e%20Etapas/Informacoes%20de%20entrada%20e%20saida.png" width="495" height="637" alt="tabelas"></a>
