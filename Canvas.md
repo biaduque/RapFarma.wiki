@@ -18,7 +18,7 @@
 ***
 
 <p align="center">
-  <a data-flickr-embed="true" href="https://github.com/biaduque/RapFarma/blob/master/Custo.png?raw=true" title="custo do projeto"><img src="https://github.com/biaduque/RapFarma/blob/master/Custo.png?raw=true" width="980" height="1534" alt="Aplicativo"></a>
+  <a data-flickr-embed="true" href="https://github.com/biaduque/RapFarma/blob/master/1.%20Apresenta%C3%A7%C3%A3o/Canvas/Planejamento_do_Projeto.png" title="custo do projeto"><img src="https://github.com/biaduque/RapFarma/blob/master/Custo.png?raw=true" width="980" height="1534" alt="Aplicativo"></a>
 </p>
 
 Confira aqui o arquivo completo para que possa ler e analisar! https://www.figma.com/file/n9EZXxnZGjZP0DgfuepmCq/Untitled?node-id=0%3A1
