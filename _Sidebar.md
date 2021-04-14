@@ -21,9 +21,9 @@
 * [Diagrama de Sequência Visão Farmácia]
 * [Diagrama de Sequência Visão Entregador]
 ### _Protótipo de Telas_
-* [Protótipos de tela do sistema visão Cliente] 
-* [Protótipos de tela do sistema visão Farmácia] 
-* [Protótipos de tela do sistema visão Entregador] 
+* [Protótipos de tela do Sistema visão Cliente] 
+* [Protótipos de tela do Sistema visão Farmácia] 
+* [Protótipos de tela do Sistema visão Entregador] 
 ### _Star UML Experience_
 * [Experiência com o APP]
 
@@ -32,7 +32,7 @@
 [Sobre o projeto]: https://github.com/biaduque/RapFarma/wiki/Sobre-o-projeto
 [Integrantes do Grupo]: https://github.com/biaduque/RapFarma/wiki/Integrantes-do-Grupo
 
-[Fluxograma e etapas da aplicação]: https://github.com/biaduque/RapFarma/wiki/Fluxograma-e-etapas-da-aplica%C3%A7%C3%A3o
+[Fluxograma e Etapas da Aplicação]: https://github.com/biaduque/RapFarma/wiki/Fluxograma-e-etapas-da-aplica%C3%A7%C3%A3o
 
 [Casos de Uso]: https://github.com/biaduque/RapFarma/wiki/Casos-de-Uso
 
@@ -48,4 +48,4 @@
 [Diagrama de Sequência Visão Farmácia]: https://github.com/biaduque/RapFarma/wiki/Diagrama-de-Sequ%C3%AAncia-Vis%C3%A3o-Farm%C3%A1cia
 [Diagrama de Sequência Visão Entregador]: https://github.com/biaduque/RapFarma/wiki/Diagrama-de-Sequ%C3%AAncia-Vis%C3%A3o-Entregador
 [Experiência com o APP]: https://github.com/biaduque/RapFarma/wiki/Star-UML-xp
-[video]: https://github.com/biaduque/RapFarma/wiki/V%C3%ADdeo-de-apresenta%C3%A7%C3%A3o-do-projeto
+[Video]: https://github.com/biaduque/RapFarma/wiki/V%C3%ADdeo-de-apresenta%C3%A7%C3%A3o-do-projeto
