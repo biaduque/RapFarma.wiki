@@ -4,8 +4,8 @@
 * [Home]
 * [Sobre o Projeto] 
 * [Integrantes do Grupo] 
-* [video]
-* [canvas e apresentação] 
+* [Video]
+* [Canvas e Apresentação] 
 ### _FLuxograma e Etapas_
 * [Fluxograma e etapas da aplicação]
 ### _Casos de Uso_
