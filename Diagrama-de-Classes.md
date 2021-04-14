@@ -1,4 +1,4 @@
-## Diagrama de classes e dicionario de classes apresentado por: Beatriz Duque, João Pedro e Daniel Faia
+## Diagrama de classes e dicionario de classes apresentado por: Beatriz Duque, João Pedro, Daniel Faia, Marcos Paulo e Felipe Pinho
 
 
 ***
