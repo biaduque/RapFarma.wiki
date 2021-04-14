@@ -1,8 +1,6 @@
 ***
 Protótipos iniciais do sistema da RapFarma, criados através dos casos de uso principais.
 
-
-
 *** 
 ## Casos de uso 
 ![](https://github.com/biaduque/RapFarma/blob/master/3.%20Casos%20de%20Uso/Diagrama%20de%20casos%20de%20Uso.png)
