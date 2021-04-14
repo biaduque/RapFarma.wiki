@@ -4,7 +4,7 @@ grupo: Beatriz Duque, João Pedro, Daniel Faia, Marcos Paulo e Felipe Pereira Pi
 
 <br>
 
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Diagrama%20de%20casos%20de%20Uso.png)
+![](https://github.com/biaduque/RapFarma/blob/master/3.%20Casos%20de%20Uso/Diagrama%20de%20casos%20de%20Uso.png)
 
 </br>
 
@@ -27,5 +27,5 @@ grupo: Beatriz Duque, João Pedro, Daniel Faia, Marcos Paulo e Felipe Pereira Pi
 
 
 <div class="parent">
-   <a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50349687591/in/dateposted-public/" title="Dicionário de dados"><img src="https://live.staticflickr.com/65535/50349687591_bf5f27991a_z.jpg" width="640" height="639" alt="Dicionário de dados">
+   <a data-flickr-embed="true" href="https://github.com/biaduque/RapFarma/blob/master/3.%20Casos%20de%20Uso/Dicionario%20de%20Dados.png" title="Dicionário de dados"><img src="https://github.com/biaduque/RapFarma/blob/master/3.%20Casos%20de%20Uso/Dicionario%20de%20Dados.png" width="640" height="639" alt="Dicionário de dados">
 </div>
