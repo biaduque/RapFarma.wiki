@@ -1,20 +1,19 @@
 # Especificação do Cenário de Uso
  
 ## Ator: Cliente
+
 ***
-Especificação do Cenário – Realizar Venda 
+## Especificação do Cenário – Realizar Venda 
 Especificação do cenário realizar venda envolvendo os três atores: Farmácia, cliente e entregador.
 ![](https://github.com/biaduque/RapFarma/blob/master/4.%20Especificacao/4.1%20Visao%20Cliente/Especifica%C3%A7%C3%A3o%20do%20cen%C3%A1rio.png)
 
-*
+***
 ## Especificação ator Cliente - Interação com o sistema
 ![](https://github.com/biaduque/RapFarma/blob/master/4.%20Especificacao/4.1%20Visao%20Cliente/Diagrama%20de%20especifica%C3%A7%C3%A3o%20do%20cliente.png)
-*
 
 ***
-Regras de Negócio – Casos de Uso 
+## Regras de Negócio – Casos de Uso 
 
-***
 |Número|Regra de negócio|
 |--------|-----------|
 |RN1|Os logins só serão aceitos após a validação do CNPJ da farmácia.|
@@ -27,14 +26,14 @@ Regras de Negócio – Casos de Uso
 |RN8|Os usuários devem aceitar os termos e condições de uso do aplicativo no momento do cadastro.|
 ***
 
-### Diagrama de Casos de Uso 
+## Diagrama de Casos de Uso 
 Caso de Uso EFETUAR COMPRA/REALIZAR PEDIDO
 <br>
 ![](https://github.com/biaduque/RapFarma/blob/master/4.%20Especificacao/4.1%20Visao%20Cliente/Uso%20cliente.png)
-
-## Especificação do cenário de Uso- Visão -> Cliente
-## Identificador RF001
 ***
+## Especificação do cenário de Uso-Visão -> Cliente
+***
+## Identificador RF001
 Caso de Efetuar Compra/Realizar Pedido  Visão Cliente
 | Nome| Coletar pedido|
 |--------|-----------|
