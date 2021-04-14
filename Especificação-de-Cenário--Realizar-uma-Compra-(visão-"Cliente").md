@@ -4,7 +4,7 @@
 ***
 Especificação do Cenário – Realizar Venda 
 Especificação do cenário realizar venda envolvendo os três atores: Farmácia, cliente e entregador.
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Especifica%C3%A7%C3%A3o%20do%20cen%C3%A1rio.png)
+![](https://github.com/biaduque/RapFarma/blob/master/4.%20Especificacao/4.1%20Visao%20Cliente/Especifica%C3%A7%C3%A3o%20do%20cen%C3%A1rio.png)
 
 *
 ## Especificação ator Cliente - Interação com o sistema
