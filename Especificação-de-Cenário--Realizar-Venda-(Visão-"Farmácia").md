@@ -10,9 +10,8 @@ FLUXOGRAMA do cenário realizar venda envolvendo os três atores: Farmácia, cli
 ## Especificação ator farmácia - Interação com o sistema
 ![](https://github.com/biaduque/RapFarma/blob/master/4.%20Especificacao/4.2%20Visao%20Farmacia/Especifia%C3%A7%C3%A3o%20-%20Farm%C3%A1cia.png)
 ***
-Regras de Negócio – Casos de Uso 
+## Regras de Negócio – Casos de Uso 
 
-***
 |Número|Regra de negócio|
 |--------|-----------|
 |RN1|Os logins só serão aceitos após a validação do CNPJ da farmácia.|
@@ -33,7 +32,7 @@ Caso de Uso REALIZAR VENDA/SEPARAR PEDIDO
 
 <br> 
 
-## Especificação do cenário de Uso- Visão -> Farmácia
+## Especificação do cenário de Uso-Visão -> Farmácia
 ## Identificador RF002
 
 </br>
