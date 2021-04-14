@@ -27,7 +27,7 @@
 ### _Star UML Experience_
 * [Experiência com o APP]
 
-[canvas e apresentação]: https://github.com/biaduque/RapFarma/wiki/Canvas
+[Canvas e Apresentação]: https://github.com/biaduque/RapFarma/wiki/Canvas
 [Home]: https://github.com/biaduque/RapFarma/wiki
 [Sobre o projeto]: https://github.com/biaduque/RapFarma/wiki/Sobre-o-projeto
 [Integrantes do Grupo]: https://github.com/biaduque/RapFarma/wiki/Integrantes-do-Grupo
