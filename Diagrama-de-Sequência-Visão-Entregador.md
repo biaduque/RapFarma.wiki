@@ -1,4 +1,3 @@
-## Feito Por: João Pedro Leite Belforti: 31954162
 
 Diagrama de Sequência dos casos de Uso referente ao Ator Entregador, elaborado tendo como base o diagrama de classes do Negócio.
 
