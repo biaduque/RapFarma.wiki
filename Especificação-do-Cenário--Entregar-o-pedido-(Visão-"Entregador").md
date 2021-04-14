@@ -4,10 +4,10 @@
 ***
 Especificação do Cenário – Realizar Venda 
 Especificação do cenário realizar venda envolvendo os três atores: Farmácia, cliente e entregador.
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Especifica%C3%A7%C3%A3o%20do%20cen%C3%A1rio.png)
+![](https://github.com/biaduque/RapFarma/blob/master/4.%20Especificacao/4.3%20Visao%20Entregador/Especifica%C3%A7%C3%A3o%20do%20cen%C3%A1rio.png)
 *
 ## Especificação ator ENTREGADOR - Interação com o sistema
-![](https://github.com/biaduque/RapFarma/blob/master/Especifica%C3%A7%C3%B5es/Especifica%C3%A7%C3%B5es/Diagrama%20de%20Especifica%C3%A7%C3%A3o%20-%20Entregador.png)
+![](https://github.com/biaduque/RapFarma/blob/master/4.%20Especificacao/4.3%20Visao%20Entregador/Diagrama%20de%20Especifica%C3%A7%C3%A3o%20-%20Entregador.png)
 *
 ***
 Regras de Negócio – Casos de Uso 
@@ -29,7 +29,7 @@ Regras de Negócio – Casos de Uso
 Diagrama de Casos de Uso 
 Caso de Uso EFETUAR COLETAR PEDIDO/ENTREGAR
 <br>
-![](https://github.com/biaduque/RapFarma/blob/master/Especifica%C3%A7%C3%B5es/Especifica%C3%A7%C3%B5es/uso%20entregador.png)
+![](https://github.com/biaduque/RapFarma/blob/master/4.%20Especificacao/4.3%20Visao%20Entregador/uso%20entregador.png)
 
 ## Especificação do cenário de Uso- Visão -> Entregador
 ## Identificador RF003
