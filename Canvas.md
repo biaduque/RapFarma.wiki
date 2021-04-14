@@ -12,7 +12,7 @@
 ***
 
 <p align="center">
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50999435480/in/dateposted-public/" title="planejamento do projeto"><img src="https://live.staticflickr.com/65535/50999435480_42be413a5e_o.png" width="903" height="1936" alt="planejamento do projeto"></a>
+<a data-flickr-embed="true" href="https://github.com/biaduque/RapFarma/blob/master/1.%20Apresenta%C3%A7%C3%A3o/Canvas/Planejamento_do_Projeto.png" title="planejamento do projeto"><img src="https://github.com/biaduque/RapFarma/blob/master/1.%20Apresenta%C3%A7%C3%A3o/Canvas/Planejamento_do_Projeto.png" width="903" height="1936" alt="planejamento do projeto"></a>
 </p>
 
 ***
