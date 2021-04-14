@@ -1,4 +1,4 @@
-## Feito Por: Beatriz Duque: 31906621
+
 
 Diagrama de Sequência dos casos de Uso referente ao Ator Cliente, elaborado tendo como base o diagrama de classes do Negócio
 ## Uso: Fazer pedido
