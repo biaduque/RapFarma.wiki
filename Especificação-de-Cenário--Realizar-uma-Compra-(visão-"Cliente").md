@@ -30,7 +30,7 @@ Regras de Negócio – Casos de Uso
 ### Diagrama de Casos de Uso 
 Caso de Uso EFETUAR COMPRA/REALIZAR PEDIDO
 <br>
-![](https://github.com/biaduque/RapFarma/blob/master/4.%20Especificacao/4.1%20Visao%20Cliente/Uso%20cliente.png)
+![]()
 
 ## Especificação do cenário de Uso- Visão -> Cliente
 ## Identificador RF001
