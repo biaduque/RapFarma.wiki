@@ -1,8 +1,6 @@
 ***
 Protótipos iniciais do sistema da RapFarma, criados através dos casos de uso principais.
 
-***
-Por: Daniel Faia.
 
 ***
 ## Casos de uso 
