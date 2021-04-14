@@ -1,7 +1,7 @@
 # Diagrama de casos de Uso
 Feito por: Beatriz Duque, João Pedro, Daniel Faia, Felipe Pereira Pinho e Marcos Paulo
 
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50330128346/in/dateposted-public/" title="_Fluxograma RapFarma"><img src="https://live.staticflickr.com/65535/50330128346_7b9a078a7f_z.jpg" width="640" height="495" alt="_Fluxograma RapFarma">
+<a data-flickr-embed="true" href="https://github.com/biaduque/RapFarma/blob/master/2.%20Fluxograma%20e%20Etapas/Fluxograma.png" title="_Fluxograma RapFarma"><img src="https://github.com/biaduque/RapFarma/blob/master/2.%20Fluxograma%20e%20Etapas/Fluxograma.png" width="640" height="495" alt="_Fluxograma RapFarma">
 
 O PDF com a descrição do do fluxograma se encontra no repositório desta wiki. 
 
