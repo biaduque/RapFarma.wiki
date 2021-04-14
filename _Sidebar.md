@@ -7,7 +7,7 @@
 * [Video]
 * [Canvas e Apresentação] 
 ### _FLuxograma e Etapas_
-* [Fluxograma e etapas da aplicação]
+* [Fluxograma e Etapas da Aplicação]
 ### _Casos de Uso_
 * [Casos de Uso] 
 ### _Especificações_
