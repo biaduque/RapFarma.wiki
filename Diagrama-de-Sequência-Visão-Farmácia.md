@@ -1,4 +1,4 @@
-## Feito Por: Daniel Faia: 31932029
+
 
 Diagrama de Sequência dos casos de Uso referente ao Ator Farmácia, elaborado tendo como base o diagrama de classes do Negócio.
 
