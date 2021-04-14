@@ -41,7 +41,7 @@ Note que foram criados diagramas de sequências para os principais casos de uso 
 ![](https://github.com/biaduque/RapFarma/blob/master/Star%20UML%20Experience/Diagrama%20de%20classes%201.1%20-%20SUML.png)
 </br>
 
-Confira o diagrama de classes **final** em: [Diagrama de classes do Negócio](https://github.com/biaduque/RapFarma/wiki/Diagrama-de-Classes)
+Confira o diagrama de classes **final** em: [Diagrama de Classes do Negócio](https://github.com/biaduque/RapFarma/wiki/Diagrama-de-Classes)
 </br>
 
 Como visto no exemplo abaixo, o Star UML facilita a criação das classes através do menu de modelos, já que ao instanciar uma classe, a mesma pode ser utilizada em outros modelos, como base. 
