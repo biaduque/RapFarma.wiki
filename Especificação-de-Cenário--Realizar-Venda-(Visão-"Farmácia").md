@@ -4,11 +4,11 @@
 ***
 ## Especificação do Cenário – Realizar Venda 
 FLUXOGRAMA do cenário realizar venda envolvendo os três atores: Farmácia, cliente e entregador.
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Especifica%C3%A7%C3%A3o%20do%20cen%C3%A1rio.png)
+![](https://github.com/biaduque/RapFarma/blob/master/4.%20Especificacao/4.2%20Visao%20Farmacia/Especifica%C3%A7%C3%A3o%20do%20cen%C3%A1rio.png)
 
 ***
 ## Especificação ator farmácia - Interação com o sistema
-![](https://raw.githubusercontent.com/biaduque/RapFarma/master/Especifica%C3%A7%C3%B5es/Especifia%C3%A7%C3%A3o%20-%20Farm%C3%A1cia.png)
+![](https://github.com/biaduque/RapFarma/blob/master/4.%20Especificacao/4.2%20Visao%20Farmacia/Especifia%C3%A7%C3%A3o%20-%20Farm%C3%A1cia.png)
 ***
 Regras de Negócio – Casos de Uso 
 
@@ -29,7 +29,7 @@ Regras de Negócio – Casos de Uso
 ## Diagrama de Casos de Uso 
 Caso de Uso REALIZAR VENDA/SEPARAR PEDIDO
 <br>
-![](https://github.com/biaduque/RapFarma/blob/master/Especifica%C3%A7%C3%B5es/Especifica%C3%A7%C3%B5es/uso%20farm%C3%A1cia.png)
+![](https://github.com/biaduque/RapFarma/blob/master/4.%20Especificacao/4.2%20Visao%20Farmacia/Uso%20farm%C3%A1cia.png)
 
 <br> 
 
