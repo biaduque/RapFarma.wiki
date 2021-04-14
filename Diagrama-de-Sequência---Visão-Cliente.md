@@ -4,7 +4,7 @@ Diagrama de Sequência dos casos de Uso referente ao Ator Cliente, elaborado ten
 ## Uso: Fazer pedido
 
 <p align="center">
-  <img width="460" height="400" src="https://github.com/biaduque/RapFarma/blob/master/caso%20de%20uso%20-%20cliente.png">
+  <img width="460" height="400" src="https://github.com/biaduque/RapFarma/blob/master/6.%20Diagrama%20de%20Sequencias/Visao%20Cliente/caso%20de%20uso%20-%20cliente.png">
 </p>
 
 
@@ -18,11 +18,11 @@ Diagrama de Sequência dos casos de Uso referente ao Ator Cliente, elaborado ten
 8. Sistema retorna tela com pagamento efetuado
 
 ## Diagrama de sequência -> fronteira 
-![](https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20cliente/Diagrama%20de%20classe%20de%20projeto%20-%20cliente%20fronteira.png)
+![](https://github.com/biaduque/RapFarma/blob/master/6.%20Diagrama%20de%20Sequencias/Visao%20Cliente/Diagrama%20de%20classe%20de%20projeto%20-%20cliente%20fronteira.png)
 ## Diagrama de sequência -> completo
-![](https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20cliente/Diagrama%20de%20sequencia%20-%20cliente1.2.png)
+![](https://github.com/biaduque/RapFarma/blob/master/6.%20Diagrama%20de%20Sequencias/Visao%20Cliente/Diagrama%20de%20sequencia%20-%20cliente1.2.png)
 ## Diagrama de  classe de PROJETO gerado
 
 <p align="center">
-  <img width="580" height="540" src="https://github.com/biaduque/RapFarma/blob/master/sequencia%20-%20cliente/Diagrama%20de%20classe%20de%20projeto%20-%20cliente1.3.png">
+  <img width="580" height="540" src="https://github.com/biaduque/RapFarma/blob/master/6.%20Diagrama%20de%20Sequencias/Visao%20Cliente/Diagrama%20de%20classe%20de%20projeto%20-%20cliente1.3.png">
 </p>
