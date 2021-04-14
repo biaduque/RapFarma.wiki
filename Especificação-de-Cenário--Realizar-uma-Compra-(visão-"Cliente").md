@@ -8,7 +8,7 @@ Especificação do cenário realizar venda envolvendo os três atores: Farmácia
 
 *
 ## Especificação ator Cliente - Interação com o sistema
-![](https://github.com/biaduque/RapFarma/blob/master/Especifica%C3%A7%C3%B5es/Especifica%C3%A7%C3%B5es/Diagrama%20de%20especifica%C3%A7%C3%A3o%20do%20cliente.png)
+![](https://github.com/biaduque/RapFarma/blob/master/4.%20Especificacao/4.1%20Visao%20Cliente/Diagrama%20de%20especifica%C3%A7%C3%A3o%20do%20cliente.png)
 *
 
 ***
@@ -30,7 +30,7 @@ Regras de Negócio – Casos de Uso
 ### Diagrama de Casos de Uso 
 Caso de Uso EFETUAR COMPRA/REALIZAR PEDIDO
 <br>
-![](https://github.com/biaduque/RapFarma/blob/master/Especifica%C3%A7%C3%B5es/Especifica%C3%A7%C3%B5es/uso%20cliente.png)
+![](https://github.com/biaduque/RapFarma/blob/master/4.%20Especificacao/4.1%20Visao%20Cliente/Uso%20cliente.png)
 
 ## Especificação do cenário de Uso- Visão -> Cliente
 ## Identificador RF001
