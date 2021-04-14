@@ -6,7 +6,7 @@
 
 
 <p align="center">
-  <a data-flickr-embed="true" href="https://www.flickr.com/photos/147494408@N05/50999433570/in/dateposted-public/" title="Aplicativo"><img src="https://live.staticflickr.com/65535/50999433570_1a032888fd_b.jpg" width="1024" height="742" alt="Aplicativo"></a>
+  <a data-flickr-embed="true" href="https://github.com/biaduque/RapFarma/blob/master/1.%20Apresenta%C3%A7%C3%A3o/Canvas/Canvas.png" title="Aplicativo"><img src="https://github.com/biaduque/RapFarma/blob/master/1.%20Apresenta%C3%A7%C3%A3o/Canvas/Canvas.png" width="1024" height="742" alt="Aplicativo"></a>
 </p>
 
 ***
