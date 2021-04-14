@@ -12,3 +12,7 @@ _As farmácias se cadastram no aplicativo e disponibilizam seu catálogo e cupon
 * where (Onde?)-> Local/Departamento: Aplicativo para dispositivos móveis, atuando primordialmente na região de São Paulo.
 * how mutch (Quanto?): Custo ou quantidade -> não definido.
 * how (Como?): Atividade/Processo -> Desenvolvimento de Software/aplicativo para dispositivos móveis, inicialmente android, aplicando conhecimentos da disciplina de projeto de software integrado à conceitos de desenvolvimento e programação mobile.
+
+## Demanda 
+
+Investidores de aplicativos mobile ou investidores focados em Startups
