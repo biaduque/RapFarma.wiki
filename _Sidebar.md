@@ -2,7 +2,7 @@
 ***
 ### _Apresentação_
 * [Home]
-* [Sobre o Projeto] 
+* [Sobre o Projeto e demanda] 
 * [Integrantes do Grupo] 
 * [Video]
 * [Canvas e Apresentação] 
@@ -29,7 +29,7 @@
 
 [Canvas e Apresentação]: https://github.com/biaduque/RapFarma/wiki/Canvas
 [Home]: https://github.com/biaduque/RapFarma/wiki
-[Sobre o projeto]: https://github.com/biaduque/RapFarma/wiki/Sobre-o-projeto
+[Sobre o projeto e demanda]: https://github.com/biaduque/RapFarma/wiki/Sobre-o-projeto
 [Integrantes do Grupo]: https://github.com/biaduque/RapFarma/wiki/Integrantes-do-Grupo
 
 [Fluxograma e Etapas da Aplicação]: https://github.com/biaduque/RapFarma/wiki/Fluxograma-e-etapas-da-aplica%C3%A7%C3%A3o
