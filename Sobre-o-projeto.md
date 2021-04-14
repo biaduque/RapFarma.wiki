@@ -7,7 +7,7 @@ _As farmácias se cadastram no aplicativo e disponibilizam seu catálogo e cupon
 ## 5w2h
 * what (O quê?): Objetivo/Meta -> oferecer aos usuários do aplicativo as melhores opções de compra e entrega de remédios em seu domicílio.
 * why (Por que?): Motivo/Beneficio -> mais opções e promoções para aqueles que buscam comprar remédios, além de favorecer as próprias fármacias, expandido o catálogo de clientes das mesmas. 
-* who (Quem?): Responsável/Equipe -> Beatriz, João Pedro e Dani Faia, equipe de desenvolvedores e programadores
+* who (Quem?): Responsável/Equipe -> Beatriz, João Pedro, Felipe, Marcos Paulo e Dani Faia, equipe de desenvolvedores e programadores
 * when (Quando?): Data/Cronograma-> Projeto a ser desenvolvido no decorrer da disciplina de Projeto de Software, da Universidade Presbiteriana Mackenzie, no segundo semestre de 2020.
 * where (Onde?)-> Local/Departamento: Aplicativo para dispositivos móveis, atuando primordialmente na região de São Paulo.
 * how mutch (Quanto?): Custo ou quantidade -> não definido.
