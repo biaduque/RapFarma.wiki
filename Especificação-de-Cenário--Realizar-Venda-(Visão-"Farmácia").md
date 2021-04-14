@@ -1,11 +1,5 @@
 # Especificação do Cenário de Uso 
 
-<br> 
-
-_Feito por: Beatriz Duque 31906621_
-
-</br>
-
 ## Ator:Farmácia
 ***
 ## Especificação do Cenário – Realizar Venda 
