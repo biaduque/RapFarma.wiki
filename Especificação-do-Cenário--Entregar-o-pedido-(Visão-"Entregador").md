@@ -1,9 +1,4 @@
 # Especificação do Cenário de Uso 
-<br> 
-
-_Feito por: João Pedro - 31954162_
-
-</br>
 
 ## Ator: Entregador
 ***
