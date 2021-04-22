@@ -3,7 +3,7 @@
 
 
 ***
-
+Leia os requisitos do projeto em: [Requisitos.pdf](https://github.com/biaduque/RapFarma/blob/master/1.%20Apresenta%C3%A7%C3%A3o/Canvas/Requisitos.pdf)
 
 <p align="center">
   <a data-flickr-embed="true" href="https://github.com/biaduque/RapFarma/blob/master/1.%20Apresenta%C3%A7%C3%A3o/Canvas/Canvas.png" title="Aplicativo"><img src="https://github.com/biaduque/RapFarma/blob/master/1.%20Apresenta%C3%A7%C3%A3o/Canvas/Canvas.png" width="1024" height="742" alt="Aplicativo"></a>
