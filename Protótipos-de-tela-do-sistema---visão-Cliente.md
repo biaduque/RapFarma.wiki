@@ -22,4 +22,4 @@ Protótipos iniciais do sistema da RapFarma, criados através dos casos de uso p
 ***
 
 ## Protótipo
-[Link para visualizar o protótipo](https://www.figma.com/proto/rfiIxF7LdcdqUtOIiTqb1W/Design-de-Software?node-id=6%3A12&scaling=scale-down&page-id=0%3A1)
+[Link para visualizar o protótipo](https://www.figma.com/proto/rfiIxF7LdcdqUtOIiTqb1W/Design-de-Software?node-id=6%3A2&scaling=scale-down&page-id=0%3A1)
