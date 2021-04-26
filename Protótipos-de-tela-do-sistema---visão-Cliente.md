@@ -20,3 +20,6 @@ Protótipos iniciais do sistema da RapFarma, criados através dos casos de uso p
 ![](https://github.com/biaduque/RapFarma/blob/master/7.%20Prototipo%20de%20Telas/Visao%20Cliente/Slide7%20-%20pedido%20-%20cliente.png)
 
 ***
+
+## Protótipo
+[Link para visualizar o protótipo](https://www.figma.com/proto/rfiIxF7LdcdqUtOIiTqb1W/Design-de-Software?node-id=6%3A12&scaling=scale-down&page-id=0%3A1)
