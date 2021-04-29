@@ -24,10 +24,10 @@
 * [Protótipos de tela do Sistema visão Cliente] 
 * [Protótipos de tela do Sistema visão Farmácia] 
 * [Protótipos de tela do Sistema visão Entregador] 
-### _Star UML Experience_
-* [Experiência com o APP]
 ### _Banco de Dados_
 * [Banco de Dados do APP]
+### _Star UML Experience_
+* [Experiência com o APP]
 
 [Canvas e Apresentação]: https://github.com/biaduque/RapFarma/wiki/Canvas
 [Home]: https://github.com/biaduque/RapFarma/wiki
