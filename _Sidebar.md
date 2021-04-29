@@ -26,6 +26,8 @@
 * [Protótipos de tela do Sistema visão Entregador] 
 ### _Star UML Experience_
 * [Experiência com o APP]
+### _Banco de Dados_
+* [Banco de Dados do APP]
 
 [Canvas e Apresentação]: https://github.com/biaduque/RapFarma/wiki/Canvas
 [Home]: https://github.com/biaduque/RapFarma/wiki
@@ -49,3 +51,5 @@
 [Diagrama de Sequência Visão Entregador]: https://github.com/biaduque/RapFarma/wiki/Diagrama-de-Sequ%C3%AAncia-Vis%C3%A3o-Entregador
 [Experiência com o APP]: https://github.com/biaduque/RapFarma/wiki/Star-UML-xp
 [Video]: https://github.com/biaduque/RapFarma/wiki/V%C3%ADdeo-de-apresenta%C3%A7%C3%A3o-do-projeto
+
+[Banco de Dados do APP]: https://github.com/biaduque/RapFarma/wiki/Banco-de-Dados
