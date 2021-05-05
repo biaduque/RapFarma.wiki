@@ -22,6 +22,14 @@ Protótipos iniciais do sistema da RapFarma, criados através dos casos de uso p
 ![](https://github.com/biaduque/RapFarma/blob/master/7.%20Prototipo%20de%20Telas/Visao%20Farmacia/Slide7%20-%20solicitacao%20-%20farmacia.png)
 
 ***
-## Protótipo INICIAL de design de telas do APLICATIVO RAPFARMA
 
-![prototipo](https://github.com/biaduque/RapFarma/blob/master/7.%20Prototipo%20de%20Telas/Prototipo%20-%20tela%20inicial.png)
+## Desenvolvimento do Protótipo
+
+[Link para visualizar o protótipo](https://www.figma.com/proto/rfiIxF7LdcdqUtOIiTqb1W/Design-de-Software?node-id=6%3A2&scaling=scale-down&page-id=0%3A1)
+
+<p align="center">
+  <img width="921" height="1477" src="https://github.com/biaduque/RapFarma/blob/master/7.%20Prototipo%20de%20Telas/Visao%20Farmacia/Desing%20de%20Telas%20-%20Farm%C3%A1cia/Telas%20Farm%C3%A1cia.png">
+</p>
+
+## Desenvolvimento do Protótipo - ambiente 
+[Link para visualizar ambiente de desenvolvimento](https://www.figma.com/file/rfiIxF7LdcdqUtOIiTqb1W/Design-de-Software?node-id=0%3A1)
