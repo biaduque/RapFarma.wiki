@@ -6,6 +6,7 @@
 * [Integrantes do Grupo] 
 * [Video]
 * [Canvas e Apresentação] 
+* [Requisitos de Software]
 ### _FLuxograma e Etapas_
 * [Fluxograma e Etapas da Aplicação]
 ### _Casos de Uso_
@@ -61,3 +62,5 @@
 [Implementação das Classes]: https://github.com/biaduque/RapFarma/wiki/Implementa%C3%A7%C3%A3o-de-Software
 
 [Teste de unidade e de Sistema]: https://github.com/biaduque/RapFarma/wiki/Teste-de-Software
+
+[Requisitos de Software]: https://github.com/biaduque/RapFarma/wiki/Requisitos-de-Software
