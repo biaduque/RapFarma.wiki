@@ -42,7 +42,7 @@ RE4 | Quando a farmácia visualiza o catálogo, pode adicionar, alterar a quanti
 RE5 | Quando o cliente finalizar o pedido, pode escolher a forma de pagamento e finalizar a compra ao validar o pagamento | RF10, RF11 | | alto	| alto | alto 
 RE6 | Quando houver pedidos disponíveis, o sistema deve notificar o entregador que pode escolher aceitar ou não  | RF12, RF13 | Na aba "Pedidos disponíveis" no espaço "entregador" o entregador pode selecionar os botões "aceitar" ou "rejeitar" | baixo | alto | alto 
 RE7 | Quando o cliente realizar um pedido, a farmácia deve ser notificada para que possa aceitar ou não | RF16 | Na aba "Novos pedidos" no espaço "farmácia" a farmácia pode selecionar os botões "aceitar" ou "rejeitar" | baixo | alto | alto
-RE8 | Quando o entregador retirar o pedido, o andamento da entrega será informada ao cliente. | RF17 | O entregador deve selecionar "pedido coletado" na aba "pedido" no espaço "entregador" para atualizar a função atualiza() | baixo | medio | baixo
+RE8 | Quando o entregador retirar o pedido, o andamento da entrega será informada ao cliente. | RF17 | O entregador deve selecionar "pedido coletado" na aba "pedido" no espaço "entregador" para atualizar a função **atualiza()** | baixo | medio | baixo
 
 
 
