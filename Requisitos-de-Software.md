@@ -1,6 +1,6 @@
 # Requisitos Funcionais do sistema
 
-|**Requisitos funcionais** | **Descrição** | **Dependências** | **How**	| **Esforço **| **Criticidade/Relevância** | **Risco** |
+|**Requisitos funcionais** | **Descrição** | **Dependências** | **How**	| **Esforço**| **Criticidade/Relevância** | **Risco** |
 |----------------------|-----------|--------------|------|---------|------------------------|-------|
 RF1 | O sistema deve buscar o produto buscado pelo cliente | 	RE1 | 	Através de um espaço delimitado na tela para "busca" em string  | 	baixo	 | alto	 | baixo
 RF2 | 	O sistema deve buscar a farmácia buscado pelo cliente | 	RE2 | 	Através de um espaço delimitado na tela para "busca" em string  | 	baixo	 | alto	 | baixo
