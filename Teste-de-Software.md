@@ -2,6 +2,9 @@
 
 ## Teste da unidade realizaPedido() 
 
+## Diagrama de classes com métodos
+![](https://github.com/biaduque/RapFarma/blob/master/5.%20Diagrama%20de%20Classes/Diagrama%20de%20classes%20atualizado%201.0.png)
+
 |Teste de Unidade|Estado de avaliação|
 |--------|-----------| 
 A função deve criar um novo pedido | 
@@ -15,6 +18,8 @@ A função retorna FALSE se o pagamento for inválido |
 # Teste de sistema
 
 ## Teste de caso de uso da classe Cliente 
+
+![](https://github.com/biaduque/RapFarma/blob/master/4.%20Especificacao/4.1%20Visao%20Cliente/Uso%20cliente.png)
 
 |Caso de uso - Cliente realiza pedido|Situação|Estado de avaliação|
 |--------|-----------|-----------|
