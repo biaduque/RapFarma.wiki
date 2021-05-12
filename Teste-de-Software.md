@@ -1,5 +1,7 @@
 # Teste de unidade 
 
+Os testes apresentados a seguir representam uma aplicação de rotina de testes realizados com os principais casos de uso do Software
+
 Teste da unidade realizaPedido( ) 
 ![](https://github.com/biaduque/RapFarma/blob/master/5.%20Diagrama%20de%20Classes/Diagrama%20de%20classes%20atualizado%201.0.png)
 
