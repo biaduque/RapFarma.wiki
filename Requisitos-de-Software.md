@@ -1,6 +1,6 @@
 # Requisitos Funcionais do sistema
 
-|Requisitos funcionais |	Descrição | Dependências | How	| Esforço | Criticidade/Relevância | Risco |
+|**Requisitos funcionais** | **Descrição** | **Dependências** | **How**	| **Esforço **| **Criticidade/Relevância** | **Risco** |
 |----------------------|-----------|--------------|------|---------|------------------------|-------|
 RF1 | O sistema deve buscar o produto buscado pelo cliente | 	RE1 | 	Através de um espaço delimitado na tela para "busca" em string  | 	baixo	 | alto	 | baixo
 RF2 | 	O sistema deve buscar a farmácia buscado pelo cliente | 	RE2 | 	Através de um espaço delimitado na tela para "busca" em string  | 	baixo	 | alto	 | baixo
@@ -22,7 +22,7 @@ RF17 | 	O sistema deve informar o andamento da entrega (pedido separado, pedido 
 RF18 | 	O sistema deve possuir um banco de dados para os catálogos das farmácias. Cada farmácia poderá alterar o espaço do banco de dados de seu domínio (seu próprio catálogo) | 	RE4,RD3,RD1 ,RE1, RE2	 | Através de um banco de dados. Cada farmácia pode manipular o seu catálogo (que fará parte desse banco de dados) inserindo, removendo, atualizando, alterando produtos | 	alto	 | alto	 | alto
 
 # Requisitos de Dados
-|Requisitos funcionais |	Descrição | Dependências | Esforço | Criticidade/Relevância | Risco |
+|**Requisitos funcionais** |**Descrição** | **Dependências** | **Esforço** | **Criticidade/Relevância** | **Risco** |
 |----------------------|-----------|--------------|---------|------------------------|-------|
 RD1	| O sistema deve permitir alterar nome, quantidade e preço do produto | 	RF7, RF8, RF14		|baixo	|alto	|alto
 RD2	| O sistema deve exibir: produto, quantidade, valor e total (no carrinho) | 	RF3, RF4, RF5, RF7, RF9 		|baixo	|alto	|medio
@@ -33,7 +33,7 @@ RD6	| O sistema deve permitir registrar: pedido e nota fiscal à farmácia aceit
 RD7 	| O sistema deve permitir excluir um produto do catálogo 	|RF6 		|baixo	|alto	|baixo
 
 # Requisitos de Execução 
-| Requisitos de Execução | Descrição | Dependencias | How | Esforço | Criticidade / Relevancia | Risco |
+| **Requisitos de Execução** | **Descrição** | **Dependencias** | **How** | **Esforço** | **Criticidade / Relevancia** | **Risco** |
 |----------------------|-----------|--------------|------|---------|------------------------|-------|
 RE1 | Quando o cliente buscar um produto, o sistema deve retornar os que estão disponíveis em farmácias mais proximas | RF1 | Busca feita em banco de dados do aplicativo | medio | alto | medio 
 RE2 | Quando o cliente buscar uma farmácia, o sistema deve retornar as farmácias mais próximas | RF2 | Busca feita em banco de dados do aplicativo | medio | alto | medio  
@@ -47,7 +47,7 @@ RE8 | Quando o entregador retirar o pedido, o andamento da entrega será informa
 
 
 # Requisitos não funcionais
-|Requisitos funcionais |	Descrição | Esforço | Criticidade/Relevância | Risco |
+|**Requisitos funcionais** |**Descrição** | **Esforço** | **Criticidade/Relevância** | **Risco** |
 |----------------------|-----------|---------|------------------------|-------|
 RNF1|	A interface deve ser intuitiva| 			alto|	alto|	medio
 RFN2|	O aplicativo deve ser acessivel |			alto|	alto|	alto
