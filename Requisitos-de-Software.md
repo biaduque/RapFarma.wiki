@@ -35,8 +35,8 @@ RD7 	| O sistema deve permitir excluir um produto do catálogo 	|RF6 		|baixo	|a
 # Requisitos de Execução 
 
 # Requisitos não funcionais
-|Requisitos funcionais |	Descrição | Dependências | Esforço | criticidade/relevância | Risco |
-|----------------------|-----------|--------------|---------|------------------------|-------|
+|Requisitos funcionais |	Descrição | Esforço | criticidade/relevância | Risco |
+|----------------------|-----------|---------|------------------------|-------|
 RNF1|	A interface deve ser intuitiva| 			alto|	alto|	medio
 RFN2|	O aplicativo deve ser acessivel |			alto|	alto|	alto
 RNF3|	O aplicativo deve possuir 3 ambientes: cliente, farmácia e entregador |			alto|	alto|	alto
