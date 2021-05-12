@@ -1,3 +1,5 @@
+# Requisitos Funcionais do sistema
+
 |Requisitos funcionais |	Descrição | Dependências | How	| Esforço | criticidade/relevância | Risco |
 |----------------------|-----------|--------------|------|---------|------------------------|-------|
 RF1 | O sistema deve buscar o produto buscado pelo cliente | 	RE1 | 	Através de um espaço delimitado na tela para "busca" em string  | 	baixo	 | alto	 | baixo
@@ -19,3 +21,17 @@ RF16 | 	O sistema deve notificar um "novo pedido" (cliente-farmácia) | 	RD6, RE
 RF17 | 	O sistema deve informar o andamento da entrega (pedido separado, pedido encaminhado, pedido entregue) | 	RE8	 | Através de uma função atualiza(),  o estado é passado para o cliente. Disponível na aba "pedido" no espaço "cliente"	 | alto	 | medio	 | alto
 RF18 | 	O sistema deve possuir um banco de dados para os catálogos das farmácias. Cada farmácia poderá alterar o espaço do banco de dados de seu domínio (seu próprio catálogo) | 	RE4,RD3,RD1 ,RE1, RE2	 | Através de um banco de dados. Cada farmácia pode manipular o seu catálogo (que fará parte desse banco de dados) inserindo, removendo, atualizando, alterando produtos | 	alto	 | alto	 | alto
 
+# Requisitos de Dados
+|Requisitos funcionais |	Descrição | Dependências | Esforço | criticidade/relevância | Risco |
+|----------------------|-----------|--------------|---------|------------------------|-------|
+RD1	| O sistema deve permitir alterar nome, quantidade e preço do produto | 	RF7, RF8, RF14		|baixo	|alto	|alto
+RD2	| O sistema deve exibir: produto, quantidade, valor e total (no carrinho) | 	RF3, RF4, RF5, RF7, RF9 		|baixo	|alto	|medio
+RD3	| O sistema deve exibir: produto, quantidade, valor (no catálogo)	| RF8, RF14,RF15		|baixo	|alto	|medio
+RD4	| O sistema deve permitir registrar: nome, data, hora e entregador ao finalizar o pedido |	RF9 		|medio	|alto	|baixo
+RD5	| O sistema deve permitir registrar: pedido, endereço e valor ao entregador aceitar um pedido |	RF13		|medio	|alto	|alto
+RD6	| O sistema deve permitir registrar: pedido e nota fiscal à farmácia aceitar um pedido.| 	RF16	|	medio	|alto	|alto
+RD7 	| O sistema deve permitir excluir um produto do catálogo 	|RF6 		|baixo	|alto	|baixo
+
+# Requisitos de Execução 
+
+# Requisitos não funcionais
