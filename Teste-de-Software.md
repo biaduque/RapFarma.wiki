@@ -31,3 +31,4 @@ RF10- O sistema deve retornar as formas de pagamento ao usuário	| O cliente fin
 RF11- O sistema deve validar o pagamento | O cliente insere os dados do pagamento
 RD2 - O sistema deve exibir: produto, quantidade, valor e total (no carrinho) | O cliente seleciona a opção de visualizar carrinho
 RF9- O sistema deve finalizar o pedido | O cliente é notificado que o pedido foi concluído
+Carrinho vazio | Cliente recebe a mensagem de carrinho vazio
