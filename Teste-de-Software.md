@@ -1,6 +1,6 @@
 # Teste de unidade 
 
-## Teste da unidade realizaPedido() 
+Teste da unidade realizaPedido() 
 ![](https://github.com/biaduque/RapFarma/blob/master/5.%20Diagrama%20de%20Classes/Diagrama%20de%20classes%20atualizado%201.0.png)
 
 |Teste de Unidade|Estado de avaliação|
