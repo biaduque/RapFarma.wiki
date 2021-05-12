@@ -1,0 +1,21 @@
+|Requisitos funcionais |	Descrição | Dependências | How	| Esforço | criticidade/relevância | Risco |
+|----------------------|-----------|--------------|------|---------|------------------------|-------|
+RF1 | O sistema deve buscar o produto buscado pelo cliente | 	RE1 | 	Através de um espaço delimitado na tela para "busca" em string  | 	baixo	 | alto	 | baixo
+RF2 | 	O sistema deve buscar a farmácia buscado pelo cliente | 	RE2 | 	Através de um espaço delimitado na tela para "busca" em string  | 	baixo	 | alto	 | baixo
+RF3 | 	O sistema deve adicionar os produtos no "carrinho virtual" | 	RD2, RE3 | 	Através de um botão "adicionar ao carrinho/ comprar" ao lado do produto	 | baixo	 | alto	 | medio
+RF4  | 	O sistema deve somar os itens e retornar um total para o cliente | 	RD2, RE3 | 	Através de uma função que calula dentro do carrinho o valor quantidade *valor unitário 	 | baixo	 | alto	 | alto
+RF5 | 	O sistema deve excluir o produto do carrinho |  	RD2, RE3	 | Através de um botão "excluir" dentro da aba "carrinho" no espaço do cliente 	 | baixo	 | alto	 | alto
+RF6 | 	O sistema deve excluir o produto do catálogo |  	RD7, RE4	 | Através de um botão "excluir" dentro da aba "catálogo" no espaço da farmácia 	 | baixo	 | alto | alto
+RF7  | 	O sistema deve alterar a quantidade dos produtos |  	RD2, RD1, RE3	 | Através de um espaço de input que recebe quantidade dentro da aba "carrinho" no espaço "cliente"	 | baixo	 | alto | 	medio
+RF8 | 	O sistema deve alterar o preço dos produtos |  	RD1, RD3, RE4	 | Através de um botão "alterar/adicionar preço" que recebe o preço dentro da aba "catálogo" no espaço "farmácia"	 | baixo	 | alto	 | medio
+RF9 | 	O sistema deve finalizar o pedido |  	RD2, RD4, RE3	 | Através de um botão "finalizar pedido" na aba "carrinho" no espaço "cliente"	 | baixo	 | alto	 | alto
+RF10 | 	O sistema deve retornar as formas de pagamento ao usuário (dinheiro, cartão, pix) | 	RE5	 | Através de uma lista selecionável de acordo com as opções disponíveis na aba "pagamento" no espaço "cliente	 | baixo	 | alto	 | medio
+RF11 | 	O sistema deve validar o pagamento |  	RE5	 | Através de uma API que validará o pagamento de acordo com o tipo escolhido	 | alto	 | alto	 |  alto
+RF12 | 	O sistema deve informar ao entregador que há entregas disponíveis |  	RE6	 | Através de uma lista de entregas disponíveis na aba "pedidos" no espaço "entregador"	 | medio	 | alto	 | alto
+RF13  | 	O sistema atribui uma entrega ao entregador conforme selecionada por ele | 	RD5, RE6	 | Através de uma função que retorna ao entregador o objeto pedido 	 | baixo	 | alto | 	medio
+RF14 |  	O sistema deve adicionar ou alterar os produtos no catálogo da farmácia |  	RD1, RD3, RE4	 | Através de um botão "adicionar novo produto" dentro da aba "catálogo" no espaço "farmácia"	 | medio	 | alto	 | medio
+RF15 | 	O sistema deve alterar a quantidade dos produtos do catálogo  | 	RD3, RE4	 | Através de um espaço de input que recebe quantidade dentro da aba "catálogo" no espaço "farmácia"	 | baixo	 | alto	 | medio
+RF16 | 	O sistema deve notificar um "novo pedido" (cliente-farmácia) | 	RD6, RE7	 | Através de uma lista de novos pedidos na aba "novos pedidos" no espaço "farmácia"	 | medio	 | alto	 | alto
+RF17 | 	O sistema deve informar o andamento da entrega (pedido separado, pedido encaminhado, pedido entregue) | 	RE8	 | Através de uma função atualiza(),  o estado é passado para o cliente. Disponível na aba "pedido" no espaço "cliente"	 | alto	 | medio	 | alto
+RF18 | 	O sistema deve possuir um banco de dados para os catálogos das farmácias. Cada farmácia poderá alterar o espaço do banco de dados de seu domínio (seu próprio catálogo) | 	RE4,RD3,RD1 ,RE1, RE2	 | Através de um banco de dados. Cada farmácia pode manipular o seu catálogo (que fará parte desse banco de dados) inserindo, removendo, atualizando, alterando produtos | 	alto	 | alto	 | alto
+
