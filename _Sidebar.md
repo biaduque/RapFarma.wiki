@@ -30,7 +30,7 @@
 ### _Star UML Experience_
 * [Experiência com o APP]
 ### _Implementação de Software_
-* [Implementação de Software]
+* [Implantação de Software]
 * [Implementação das Classes]
 ### _Teste de Software_ 
 * [Teste de unidade e de Sistema]
@@ -61,7 +61,7 @@
 [Banco de Dados do APP]: https://github.com/biaduque/RapFarma/wiki/Banco-de-Dados
 
 [Implementação das Classes]: https://github.com/biaduque/RapFarma/wiki/Implementa%C3%A7%C3%A3o-de-Software
-[Implementação de Software]: https://github.com/biaduque/RapFarma/wiki/Implanta%C3%A7%C3%A3o-de-Software
+[Implantação de Software]: https://github.com/biaduque/RapFarma/wiki/Implanta%C3%A7%C3%A3o-de-Software
 [Teste de unidade e de Sistema]: https://github.com/biaduque/RapFarma/wiki/Teste-de-Software
 
 [Requisitos de Software]: https://github.com/biaduque/RapFarma/wiki/Requisitos-de-Software
