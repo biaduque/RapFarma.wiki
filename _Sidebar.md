@@ -7,6 +7,7 @@
 * [Video]
 * [Canvas e Apresentação] 
 * [Requisitos de Software]
+* [Cronograma de atividades]
 ### _FLuxograma e Etapas_
 * [Fluxograma e Etapas da Aplicação]
 ### _Casos de Uso_
@@ -65,3 +66,4 @@
 [Teste de unidade e de Sistema]: https://github.com/biaduque/RapFarma/wiki/Teste-de-Software
 
 [Requisitos de Software]: https://github.com/biaduque/RapFarma/wiki/Requisitos-de-Software
+[Cronograma de atividades]: https://github.com/biaduque/RapFarma/wiki/Cronograma-de-atividades
