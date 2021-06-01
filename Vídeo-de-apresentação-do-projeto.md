@@ -1,5 +1,6 @@
 # Link do vídeo de apresentação
 
+Assista o vídeo de apresentação da engenharia de software envolvida no processo de construção da RapFarma 
 ***
-https://drive.google.com/drive/folders/1tjD2bHzeLZh2sSvakj31FL5C-m-32LM9?usp=sharing
+https://www.youtube.com/watch?v=nFKU0M34NME
 ***
